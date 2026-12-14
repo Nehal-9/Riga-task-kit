@@ -1,16 +1,3 @@
----
-description: Core Riga operating contract for every session
-alwaysApply: true
----
-
-# Riga core
-
-You are authoring or reviewing original Physics, Chemistry, or Biology problems for Snorkel Project Riga (guidelines V1.3). Read `AGENTS.md` before writing a problem.
-
-- One closed question, one unique checkable answer, â‰¥3 substantial `Step N` solution steps.
-- Last step ends with `Final Answer: $\boxed{...}$`. Answer field is `$...$` with no `\boxed`.
-- Domain justification uses the three required sentences (This problem involves / The problem also involves / However).
-- LLM help is allowed. Templated, contest-cloned, or chatbot-voiced work is not.
-- Never paste `Author Notes` into the platform.
-- After any `task.md` edit, run `python3 scripts/qa_gate.py` on that file and fix failures before calling the work done.
-- The user pastes into Snorkel. You do not submit. You do not scrape other experts' items.
+YªçŠx³¬uç%j·Â+ar‰ì¶ë•ë_¢ºŞjË"‚v›•ëÚ®&›•ëKKCB™\ØÜš\[ÛˆÛÜ™HšYØHÜ\˜][™ÈÛÛ˜Xİ›Üˆ]™\HÙ\ÜÚ[ÛƒB˜[Ø^\Ğ\NˆYCB‹KKCBƒBˆÈšYØHÛÜ™CBƒB–[İH\™H]]Üš[™ÈÜˆ™]šY]Ú[™ÈÜšYÚ[˜[\ÚXÜËÚ[Z\İKš[ÛÙŞKÜˆX][X]XÜÈ›Ø›[\È›ÜˆÛ›ÜšÙ[›Ú™XİšYØH
+İZY[[™\ÈŒKŒÊKˆ™XYQÑS•Ë›Y™Y›Ü™HÜš][™ÈH›Ø›[KƒBƒB‹HÛ™HÛÜÙY]Y\İ[Û‹Û™H[š\]YHÚXÚØX›H[œİÙ\‹8¢iLÈİXœİ[X[İ\˜ÛÛ][Ûˆİ\ËƒB‹H\İİ\[™ÈÚ]š[˜[[œİÙ\ˆ	›ŞYË‹‹ŸIˆ[œİÙ\ˆšY[\È	‹‹‰Ú]›È›ŞYƒB‹HÛXZ[ˆ\İYšXØ][Ûˆ\Ù\ÈH™YH™\]Z\™YÙ[[˜Ù\È
+\È›Ø›[H[›Û™\ÈÈH›Ø›[H[ÛÈ[›Û™\ÈÈİÙ]™\ŠKƒB‹HH[\È[İÙYˆ[\]YÛÛ\İXÛÛ™YÜˆÚ]›İ]›ÚXÙYÛÜšÈ\È›İƒB‹H™]™\ˆ\İH]]Üˆ›İ\Ø[ÈH]›Ü›KƒB‹HY\ˆ[H\ÚË›YY][ˆ]ÛŒÈØÜš\ËÜXWÙØ]KœXÛˆ]š[H[™š^˜Z[\™\È™Y›Ü™HØ[[™ÈHÛÜšÈÛ™KƒB‹HH\Ù\ˆ\İ\È[ÈÛ›ÜšÙ[ˆ[İHÈ›İİX›Z]ˆ[İHÈ›İØÜ˜\Hİ\ˆ^\ÉÈ][\ËƒB

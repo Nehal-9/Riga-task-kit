@@ -1,15 +1,1 @@
-# Domain catalogs
-
-Machine-readable tree: `data/catalogs/domains.json` (16 Biology, 18 Chemistry, 16 Physics domains, each with subdomains).
-
-Pick the pair that names the **subject of the question**, not a tool used in one solution. The Domain Explanation must name a runner-up pair and say why it loses.
-
-**Live Biology dropdown** on this account: `data/catalogs/platform_domains.json`. Genetics and Genomics appears in the PDF but is not selectable here. Do not assign it.
-
-Problem forms (all fields): `data/catalogs/problem_types.json`  
-Answer types (per field): `data/catalogs/answer_types.json`
-
-```bash
-python3 scripts/list_catalog.py --field Biology
-python3 scripts/list_catalog.py --field Chemistry --types
-```
+YªçŠx³¬uç%j·Â+ar‰ì¶ë•ë_¢ºŞjË"‚v›•ëÚ®&›•ëj¹âğjÇ^rV«yÜ"¶(Ën±é^µú+­æ¬²('i¹^½ªâi¹^°Œ½µ…¥¸…Ñ…±½Ì4(4)5…¡¥¹”µÉ•…‘…‰±”ÑÉ•”è‘…Ñ„½…Ñ…±½Ì½‘½µ…¥¹Ì¹©Í½¹€€ ÄØ	¥½±½ä°€Äà¡•µ¥ÍÑÉä°€ÄØA¡åÍ¥Ì°…¹€ÄÜ5…Ñ¡•µ…Ñ¥Ì‘½µ…¥¹Ì°•… İ¥Ñ ÍÕ‰‘½µ…¥¹Ì¤¸4(4)A¥¬Ñ¡”Á…¥ÈÑ¡…Ğ¹…µ•ÌÑ¡”€¨©ÍÕ‰©•Ğ½˜Ñ¡”ÅÕ•ÍÑ¥½¸¨¨°¹½Ğ„Ñ½½°ÕÍ•¥¸½¹”Í½±ÕÑ¥½¸¸Q¡”½µ…¥¸áÁ±…¹…Ñ¥½¸µÕÍĞ¹…µ”„ÉÕ¹¹•ÈµÕÀÁ…¥È…¹Í…äİ¡ä¥Ğ±½Í•Ì¸4(4(¨©1¥Ù”	¥½±½ä‘É½Á‘½İ¸¨¨½¸Ñ¡¥Ì…½Õ¹Ğè‘…Ñ„½…Ñ…±½Ì½Á±…Ñ™½Éµ}‘½µ…¥¹Ì¹©Í½¹€¸•¹•Ñ¥Ì…¹•¹½µ¥Ì…ÁÁ•…ÉÌ¥¸Ñ¡”A‰ÕĞ¥Ì¹½ĞÍ•±•Ñ…‰±”¡•É”¸¼¹½Ğ…ÍÍ¥¸¥Ğ¸4(4)AÉ½‰±•´™½ÉµÌ€¡…±°™¥•±‘Ì¤è‘…Ñ„½…Ñ…±½Ì½ÁÉ½‰±•µ}ÑåÁ•Ì¹©Í½¹€€€4)¹Íİ•ÈÑåÁ•Ì€¡Á•È™¥•±¤è‘…Ñ„½…Ñ…±½Ì½…¹Íİ•É}ÑåÁ•Ì¹©Í½¹€4(4)‰…Í 4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½±¥ÍÑ}…Ñ…±½œ¹Áä€´µ™¥•±	¥½±½ä4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½±¥ÍÑ}…Ñ…±½œ¹Áä€´µ™¥•±¡•µ¥ÍÑÉä€´µÑåÁ•Ì4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½±¥ÍÑ}…Ñ…±½œ¹Áä€´µ™¥•±5…Ñ¡•µ…Ñ¥Ì4)€4(

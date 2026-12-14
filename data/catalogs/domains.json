@@ -1,512 +1,1 @@
-{
-  "Biology": {
-    "Cell Biology": [
-      "Cell structure and organelles",
-      "Membrane structure and transport",
-      "Cell cycle and mitosis",
-      "Meiosis and gametogenesis",
-      "Cytoskeleton and cell motility",
-      "Cell communication",
-      "Cell differentiation and specialization",
-      "Cell death and survival"
-    ],
-    "Molecular Biology": [
-      "DNA structure and replication",
-      "Transcription",
-      "RNA processing",
-      "Translation",
-      "Gene regulation",
-      "Mutations and molecular consequences",
-      "Molecular techniques",
-      "Genome editing"
-    ],
-    "Genetics and Genomics": [
-      "Mendelian inheritance",
-      "Non-Mendelian inheritance",
-      "Pedigree analysis",
-      "Linkage and recombination",
-      "Chromosomal abnormalities",
-      "Quantitative genetics",
-      "Genomics",
-      "Population genetics"
-    ],
-    "Evolutionary Biology": [
-      "Natural selection",
-      "Genetic drift and gene flow",
-      "Mutation and variation",
-      "Phylogenetics",
-      "Speciation",
-      "Evolutionary mechanisms",
-      "Molecular evolution",
-      "Adaptation and life-history evolution"
-    ],
-    "Ecology": [
-      "Population ecology",
-      "Community ecology",
-      "Ecosystem ecology",
-      "Behavioral ecology",
-      "Conservation biology",
-      "Biogeography",
-      "Ecological modeling",
-      "Human impacts and global change"
-    ],
-    "Physiology and Homeostasis": [
-      "Homeostasis and feedback",
-      "Cardiovascular physiology",
-      "Respiratory physiology",
-      "Renal and osmoregulatory physiology",
-      "Digestive physiology and nutrition",
-      "Endocrine physiology",
-      "Musculoskeletal physiology",
-      "Thermoregulation and stress physiology"
-    ],
-    "Anatomy and Morphology": [
-      "Human anatomy",
-      "Comparative anatomy",
-      "Tissue structure",
-      "Organ systems",
-      "Morphological traits",
-      "Plant anatomy",
-      "Developmental morphology",
-      "Anatomical imaging and diagrams"
-    ],
-    "Developmental Biology": [
-      "Gametogenesis and fertilization",
-      "Cleavage and gastrulation",
-      "Organogenesis",
-      "Cell fate and differentiation",
-      "Pattern formation",
-      "Developmental gene regulation",
-      "Stem cells and regeneration",
-      "Developmental disorders"
-    ],
-    "Microbiology and Virology": [
-      "Bacterial cell structure",
-      "Microbial growth",
-      "Microbial metabolism",
-      "Microbial genetics",
-      "Virology",
-      "Pathogenesis and virulence",
-      "Antimicrobials and resistance",
-      "Microbial ecology"
-    ],
-    "Immunology": [
-      "Innate immunity",
-      "Adaptive immunity",
-      "Antibodies and antigens",
-      "Major histocompatibility complex",
-      "Vaccination and immunological memory",
-      "Hypersensitivity and autoimmunity",
-      "Immunodeficiency",
-      "Immunological assays"
-    ],
-    "Neuroscience and Behavior": [
-      "Neuron structure and function",
-      "Membrane potentials and action potentials",
-      "Synaptic transmission",
-      "Sensory systems",
-      "Motor systems",
-      "Brain regions and circuits",
-      "Learning and plasticity",
-      "Behavioral biology"
-    ],
-    "Plant Biology": [
-      "Plant cells and tissues",
-      "Photosynthesis",
-      "Plant water and nutrient transport",
-      "Plant growth and hormones",
-      "Plant reproduction",
-      "Plant responses to environment",
-      "Plant diversity and classification",
-      "Plant biotechnology"
-    ],
-    "Biochemistry and Metabolism": [
-      "Biomolecules",
-      "Protein structure and function",
-      "Enzyme kinetics",
-      "Cellular respiration",
-      "Fermentation and anaerobic metabolism",
-      "Photosynthetic metabolism",
-      "Metabolic regulation",
-      "Bioenergetics"
-    ],
-    "Bioinformatics and Computational Biology": [
-      "Sequence alignment",
-      "Genome annotation",
-      "Phylogenomic analysis",
-      "Transcriptomics",
-      "Proteomics",
-      "Biological databases and identifiers",
-      "Network biology",
-      "Computational modeling"
-    ],
-    "Experimental Biology and Biostatistics": [
-      "Experimental design",
-      "Microscopy and imaging",
-      "Laboratory assays",
-      "Data visualization",
-      "Biostatistical inference",
-      "Experimental controls and validity",
-      "Dose-response and response curves",
-      "Measurement error and uncertainty"
-    ],
-    "Taxonomy and Biodiversity": [
-      "Biological classification",
-      "Species concepts",
-      "Prokaryotic diversity",
-      "Protist and fungal diversity",
-      "Animal diversity",
-      "Plant diversity",
-      "Biodiversity metrics",
-      "Identification keys and diagnostic traits"
-    ]
-  },
-  "Chemistry": {
-    "General Chemistry and Measurement": [
-      "Units, measurement, and significant figures",
-      "Moles and molar quantities",
-      "Chemical formulas and nomenclature",
-      "Chemical composition",
-      "Laboratory quantities and preparation",
-      "Chemical classification",
-      "Introductory chemical modeling"
-    ],
-    "Atomic Structure and Periodicity": [
-      "Atomic structure",
-      "Electron configurations",
-      "Quantum numbers and orbitals",
-      "Periodic trends",
-      "Isotopes and mass spectrometry",
-      "Photoelectron and atomic spectra",
-      "Periodic classification"
-    ],
-    "Chemical Bonding and Molecular Structure": [
-      "Lewis structures",
-      "VSEPR and molecular geometry",
-      "Bond polarity and molecular polarity",
-      "Intermolecular forces",
-      "Bond order and bond strength",
-      "Valence bond and hybridization models",
-      "Molecular orbital theory",
-      "Structure-property relationships"
-    ],
-    "Stoichiometry and Chemical Reactions": [
-      "Balancing chemical equations",
-      "Reaction stoichiometry",
-      "Limiting reactants and excess reagents",
-      "Percent yield and purity",
-      "Reaction classification",
-      "Net ionic equations",
-      "Combustion analysis",
-      "Gas stoichiometry"
-    ],
-    "States of Matter and Phase Behavior": [
-      "Gas laws",
-      "Gas mixtures and partial pressures",
-      "Real gases",
-      "Liquids and solids",
-      "Phase changes",
-      "Phase diagrams",
-      "Crystalline solids",
-      "Colligative phase behavior"
-    ],
-    "Solutions and Mixtures": [
-      "Concentration units",
-      "Dilution and mixing",
-      "Solubility and saturation",
-      "Electrolytes and solution conductivity",
-      "Colligative properties",
-      "Activity and non-ideal solutions",
-      "Partitioning and extraction",
-      "Solvent and solute effects"
-    ],
-    "Chemical Thermodynamics": [
-      "Thermochemical calculations",
-      "Enthalpy and Hess's law",
-      "Entropy",
-      "Gibbs free energy",
-      "Thermodynamic state functions",
-      "Phase-transition thermodynamics",
-      "Temperature dependence",
-      "Statistical thermodynamics"
-    ],
-    "Chemical Kinetics": [
-      "Reaction rates",
-      "Rate laws and reaction order",
-      "Integrated rate laws",
-      "Half-life and lifetime",
-      "Arrhenius behavior",
-      "Reaction mechanisms",
-      "Steady-state and pre-equilibrium approximations",
-      "Catalysis kinetics"
-    ],
-    "Chemical Equilibrium": [
-      "Equilibrium constants",
-      "Reaction quotient and direction",
-      "Equilibrium composition",
-      "Le ChÃ¢telier's principle",
-      "Heterogeneous equilibria",
-      "Coupled equilibria",
-      "Temperature dependence of equilibrium",
-      "Equilibrium approximations"
-    ],
-    "Acids, Bases, and Aqueous Equilibria": [
-      "Acid-base definitions and strength",
-      "pH and pOH calculations",
-      "Weak acid and weak base equilibria",
-      "Buffers",
-      "Acid-base titrations",
-      "Polyprotic acids and bases",
-      "Solubility equilibria",
-      "Complex-ion equilibria"
-    ],
-    "Electrochemistry": [
-      "Oxidation states and redox classification",
-      "Balancing redox reactions",
-      "Galvanic cells",
-      "Standard reduction potentials",
-      "Nernst equation",
-      "Electrolysis",
-      "Electrochemical thermodynamics",
-      "Batteries, corrosion, and applied cells"
-    ],
-    "Organic Chemistry": [
-      "Structure and nomenclature",
-      "Functional group chemistry",
-      "Isomerism",
-      "Stereochemistry",
-      "Reaction mechanisms",
-      "Substitution and elimination reactions",
-      "Addition and aromatic reactions",
-      "Carbonyl and carboxylic acid derivative chemistry",
-      "Spectroscopic structure determination",
-      "Synthesis and retrosynthesis"
-    ],
-    "Inorganic and Coordination Chemistry": [
-      "Main-group chemistry",
-      "Transition metal chemistry",
-      "Coordination compounds",
-      "Crystal field and ligand field theory",
-      "Organometallic chemistry",
-      "Bioinorganic chemistry",
-      "Solid-state inorganic chemistry",
-      "Inorganic reaction mechanisms"
-    ],
-    "Analytical Chemistry": [
-      "Quantitative analysis",
-      "Calibration and standardization",
-      "Titrimetric analysis",
-      "Gravimetric analysis",
-      "Spectroscopic analysis",
-      "Chromatography",
-      "Electroanalytical methods",
-      "Error, uncertainty, and statistics",
-      "Sampling and sample preparation"
-    ],
-    "Physical Chemistry and Spectroscopy": [
-      "Quantum chemistry",
-      "Molecular orbital and electronic structure",
-      "Rotational and vibrational spectroscopy",
-      "Electronic spectroscopy",
-      "Magnetic resonance spectroscopy",
-      "Statistical mechanics",
-      "Molecular thermodynamics",
-      "Surface and interfacial chemistry"
-    ],
-    "Biochemistry and Chemical Biology": [
-      "Biomolecular structure",
-      "Protein chemistry",
-      "Enzyme kinetics",
-      "Biochemical thermodynamics",
-      "Metabolic pathways",
-      "Acid-base behavior in biomolecules",
-      "Ligand binding and cooperativity",
-      "Chemical biology methods"
-    ],
-    "Materials, Polymer, and Solid-State Chemistry": [
-      "Polymer chemistry",
-      "Polymer properties",
-      "Solid-state structure",
-      "Electronic materials",
-      "Nanomaterials",
-      "Materials characterization",
-      "Ceramic and ionic materials",
-      "Functional and soft materials"
-    ],
-    "Computational and Theoretical Chemistry": [
-      "Electronic structure methods",
-      "Molecular mechanics",
-      "Molecular dynamics",
-      "Monte Carlo methods",
-      "Potential energy surfaces",
-      "Computational thermochemistry",
-      "Cheminformatics",
-      "Theoretical model selection"
-    ]
-  },
-  "Physics": {
-    "Measurement, Units, and Experimental Physics": [
-      "Units and dimensional analysis",
-      "Significant figures and uncertainty",
-      "Experimental design and controls",
-      "Data analysis and fitting",
-      "Instrumentation and sensors",
-      "Error analysis",
-      "Physical estimation",
-      "Model validation"
-    ],
-    "Kinematics and Dynamics": [
-      "One-dimensional kinematics",
-      "Two- and three-dimensional kinematics",
-      "Newton's laws",
-      "Friction and contact forces",
-      "Circular motion",
-      "Constraint dynamics",
-      "Drag and resistive forces",
-      "Non-inertial frames"
-    ],
-    "Energy, Momentum, and Rotational Mechanics": [
-      "Work and kinetic energy",
-      "Potential energy and conservative forces",
-      "Conservation of mechanical energy",
-      "Power and efficiency",
-      "Linear momentum and impulse",
-      "Collisions and explosions",
-      "Rotational kinematics and dynamics",
-      "Moment of inertia",
-      "Angular momentum",
-      "Static equilibrium"
-    ],
-    "Oscillations, Waves, and Acoustics": [
-      "Simple harmonic motion",
-      "Damped and driven oscillations",
-      "Mechanical waves",
-      "Superposition and interference",
-      "Sound waves",
-      "Wave propagation",
-      "Fourier and normal modes",
-      "Nonlinear waves"
-    ],
-    "Thermodynamics and Statistical Physics": [
-      "Temperature and heat",
-      "Thermal expansion",
-      "Ideal gases",
-      "Thermodynamic processes",
-      "First law of thermodynamics",
-      "Entropy and second law",
-      "Heat engines and refrigerators",
-      "Statistical mechanics"
-    ],
-    "Electricity and Magnetism": [
-      "Electrostatics",
-      "Electric potential",
-      "Gauss's law",
-      "Capacitance and dielectrics",
-      "Electric current and resistance",
-      "Magnetic forces and fields",
-      "AmpÃ¨re's law and Biot-Savart law",
-      "Electromagnetic induction",
-      "Maxwell's equations"
-    ],
-    "Circuits and Electronics": [
-      "DC circuits",
-      "RC, RL, and RLC circuits",
-      "AC circuits",
-      "Circuit power and energy",
-      "Capacitor and inductor networks",
-      "Diodes and semiconductor devices",
-      "Operational amplifier circuits",
-      "Signal filtering and frequency response"
-    ],
-    "Optics": [
-      "Geometric optics",
-      "Reflection and mirrors",
-      "Refraction and lenses",
-      "Optical instruments",
-      "Interference",
-      "Diffraction",
-      "Polarization",
-      "Wave optics and coherence"
-    ],
-    "Fluid Mechanics and Continuum Physics": [
-      "Fluid statics",
-      "Buoyancy",
-      "Fluid flow",
-      "Bernoulli's principle",
-      "Viscosity and drag",
-      "Surface tension and capillarity",
-      "Elasticity and stress-strain",
-      "Continuum waves and fields"
-    ],
-    "Relativity": [
-      "Lorentz transformations",
-      "Time dilation and length contraction",
-      "Relativistic velocity addition",
-      "Relativistic momentum and energy",
-      "Spacetime intervals and causality",
-      "Relativistic Doppler effect",
-      "Equivalence principle and gravitational time dilation",
-      "General relativity basics"
-    ],
-    "Quantum Mechanics": [
-      "Wavefunctions and probability",
-      "SchrÃ¶dinger equation systems",
-      "Operators and observables",
-      "Angular momentum and spin",
-      "Quantum tunneling",
-      "Perturbation theory",
-      "Identical particles",
-      "Quantum information basics"
-    ],
-    "Atomic, Molecular, and Optical Physics": [
-      "Atomic energy levels",
-      "Hydrogenic atoms",
-      "Fine structure and hyperfine structure",
-      "Molecular rotation and vibration",
-      "Selection rules",
-      "Lasers and optical pumping",
-      "Light-matter interaction",
-      "Spectroscopic analysis"
-    ],
-    "Nuclear and Particle Physics": [
-      "Nuclear structure",
-      "Radioactive decay",
-      "Nuclear reactions",
-      "Fission and fusion",
-      "Radiation and matter",
-      "Particle classification",
-      "Conservation laws",
-      "Standard Model interactions"
-    ],
-    "Condensed Matter and Materials Physics": [
-      "Crystal structure",
-      "Band theory",
-      "Semiconductors",
-      "Phonons and lattice vibrations",
-      "Magnetism",
-      "Superconductivity",
-      "Thermal and electrical transport",
-      "Soft matter and polymers"
-    ],
-    "Astrophysics, Cosmology, and Gravitation": [
-      "Newtonian gravitation",
-      "Orbital mechanics",
-      "Stellar properties",
-      "Stellar evolution",
-      "Galaxies and large-scale structure",
-      "Cosmology",
-      "Observational astronomy",
-      "Compact objects and relativistic astrophysics"
-    ],
-    "Plasma Physics and Electromagnetic Media": [
-      "Plasma parameters",
-      "Charged-particle motion",
-      "Magnetohydrodynamics",
-      "Plasma waves and instabilities",
-      "Electromagnetic waves in media",
-      "Dielectric and magnetic media",
-      "Waveguides and cavities",
-      "Space and fusion plasmas"
-    ]
-  }
-}
+YªçŠx³¬uç%j·Â+ar‰ì¶ë•ë_¢ºÞjË"‚v›•ëÚ®&›•ëj¹âžðjÇ^rV«yÜ"¶(žËn±é^µú+­æ¬²('i¹^½ªâi¹^±ì4(€€‰	¥½±½äˆèì4(€€€€‰•±°	¥½±½äˆèl4(€€€€€€‰•±°ÍÑÉÕÑÕÉ”…¹½É…¹•±±•Ìˆ°4(€€€€€€‰5•µ‰É…¹”ÍÑÉÕÑÕÉ”…¹ÑÉ…¹ÍÁ½ÉÐˆ°4(€€€€€€‰•±°å±”…¹µ¥Ñ½Í¥Ìˆ°4(€€€€€€‰5•¥½Í¥Ì…¹…µ•Ñ½•¹•Í¥Ìˆ°4(€€€€€€‰åÑ½Í­•±•Ñ½¸…¹•±°µ½Ñ¥±¥Ñäˆ°4(€€€€€€‰•±°½µµÕ¹¥…Ñ¥½¸ˆ°4(€€€€€€‰•±°‘¥™™•É•¹Ñ¥…Ñ¥½¸…¹ÍÁ•¥…±¥é…Ñ¥½¸ˆ°4(€€€€€€‰•±°‘•…Ñ …¹ÍÕÉÙ¥Ù…°ˆ4(€€€t°4(€€€€‰5½±•Õ±…È	¥½±½äˆèl4(€€€€€€‰9ÍÑÉÕÑÕÉ”…¹É•Á±¥…Ñ¥½¸ˆ°4(€€€€€€‰QÉ…¹ÍÉ¥ÁÑ¥½¸ˆ°4(€€€€€€‰I9ÁÉ½•ÍÍ¥¹œˆ°4(€€€€€€‰QÉ…¹Í±…Ñ¥½¸ˆ°4(€€€€€€‰•¹”É•Õ±…Ñ¥½¸ˆ°4(€€€€€€‰5ÕÑ…Ñ¥½¹Ì…¹µ½±•Õ±…È½¹Í•ÅÕ•¹•Ìˆ°4(€€€€€€‰5½±•Õ±…ÈÑ•¡¹¥ÅÕ•Ìˆ°4(€€€€€€‰•¹½µ”•‘¥Ñ¥¹œˆ4(€€€t°4(€€€€‰•¹•Ñ¥Ì…¹•¹½µ¥Ìˆèl4(€€€€€€‰5•¹‘•±¥…¸¥¹¡•É¥Ñ…¹”ˆ°4(€€€€€€‰9½¸µ5•¹‘•±¥…¸¥¹¡•É¥Ñ…¹”ˆ°4(€€€€€€‰A•‘¥É•”…¹…±åÍ¥Ìˆ°4(€€€€€€‰1¥¹­…”…¹É•½µ‰¥¹…Ñ¥½¸ˆ°4(€€€€€€‰¡É½µ½Í½µ…°…‰¹½Éµ…±¥Ñ¥•Ìˆ°4(€€€€€€‰EÕ…¹Ñ¥Ñ…Ñ¥Ù”•¹•Ñ¥Ìˆ°4(€€€€€€‰•¹½µ¥Ìˆ°4(€€€€€€‰A½ÁÕ±…Ñ¥½¸•¹•Ñ¥Ìˆ4(€€€t°4(€€€€‰Ù½±ÕÑ¥½¹…Éä	¥½±½äˆèl4(€€€€€€‰9…ÑÕÉ…°Í•±•Ñ¥½¸ˆ°4(€€€€€€‰•¹•Ñ¥Œ‘É¥™Ð…¹•¹”™±½Üˆ°4(€€€€€€‰5ÕÑ…Ñ¥½¸…¹Ù…É¥…Ñ¥½¸ˆ°4(€€€€€€‰A¡å±½•¹•Ñ¥Ìˆ°4(€€€€€€‰MÁ•¥…Ñ¥½¸ˆ°4(€€€€€€‰Ù½±ÕÑ¥½¹…Éäµ•¡…¹¥ÍµÌˆ°4(€€€€€€‰5½±•Õ±…È•Ù½±ÕÑ¥½¸ˆ°4(€€€€€€‰‘…ÁÑ…Ñ¥½¸…¹±¥™”µ¡¥ÍÑ½Éä•Ù½±ÕÑ¥½¸ˆ4(€€€t°4(€€€€‰½±½äˆèl4(€€€€€€‰A½ÁÕ±…Ñ¥½¸•½±½äˆ°4(€€€€€€‰½µµÕ¹¥Ñä•½±½äˆ°4(€€€€€€‰½ÍåÍÑ•´•½±½äˆ°4(€€€€€€‰	•¡…Ù¥½É…°•½±½äˆ°4(€€€€€€‰½¹Í•ÉÙ…Ñ¥½¸‰¥½±½äˆ°4(€€€€€€‰	¥½•½É…Á¡äˆ°4(€€€€€€‰½±½¥…°µ½‘•±¥¹œˆ°4(€€€€€€‰!Õµ…¸¥µÁ…ÑÌ…¹±½‰…°¡…¹”ˆ4(€€€t°4(€€€€‰A¡åÍ¥½±½ä…¹!½µ•½ÍÑ…Í¥Ìˆèl4(€€€€€€‰!½µ•½ÍÑ…Í¥Ì…¹™••‘‰…¬ˆ°4(€€€€€€‰…É‘¥½Ù…ÍÕ±…ÈÁ¡åÍ¥½±½äˆ°4(€€€€€€‰I•ÍÁ¥É…Ñ½ÉäÁ¡åÍ¥½±½äˆ°4(€€€€€€‰I•¹…°…¹½Íµ½É•Õ±…Ñ½ÉäÁ¡åÍ¥½±½äˆ°4(€€€€€€‰¥•ÍÑ¥Ù”Á¡åÍ¥½±½ä…¹¹ÕÑÉ¥Ñ¥½¸ˆ°4(€€€€€€‰¹‘½É¥¹”Á¡åÍ¥½±½äˆ°4(€€€€€€‰5ÕÍÕ±½Í­•±•Ñ…°Á¡åÍ¥½±½äˆ°4(€€€€€€‰Q¡•Éµ½É•Õ±…Ñ¥½¸…¹ÍÑÉ•ÍÌÁ¡åÍ¥½±½äˆ4(€€€t°4(€€€€‰¹…Ñ½µä…¹5½ÉÁ¡½±½äˆèl4(€€€€€€‰!Õµ…¸…¹…Ñ½µäˆ°4(€€€€€€‰½µÁ…É…Ñ¥Ù”…¹…Ñ½µäˆ°4(€€€€€€‰Q¥ÍÍÕ”ÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰=É…¸ÍåÍÑ•µÌˆ°4(€€€€€€‰5½ÉÁ¡½±½¥…°ÑÉ…¥ÑÌˆ°4(€€€€€€‰A±…¹Ð…¹…Ñ½µäˆ°4(€€€€€€‰•Ù•±½Áµ•¹Ñ…°µ½ÉÁ¡½±½äˆ°4(€€€€€€‰¹…Ñ½µ¥…°¥µ…¥¹œ…¹‘¥…É…µÌˆ4(€€€t°4(€€€€‰•Ù•±½Áµ•¹Ñ…°	¥½±½äˆèl4(€€€€€€‰…µ•Ñ½•¹•Í¥Ì…¹™•ÉÑ¥±¥é…Ñ¥½¸ˆ°4(€€€€€€‰±•…Ù…”…¹…ÍÑÉÕ±…Ñ¥½¸ˆ°4(€€€€€€‰=É…¹½•¹•Í¥Ìˆ°4(€€€€€€‰•±°™…Ñ”…¹‘¥™™•É•¹Ñ¥…Ñ¥½¸ˆ°4(€€€€€€‰A…ÑÑ•É¸™½Éµ…Ñ¥½¸ˆ°4(€€€€€€‰•Ù•±½Áµ•¹Ñ…°•¹”É•Õ±…Ñ¥½¸ˆ°4(€€€€€€‰MÑ•´•±±Ì…¹É••¹•É…Ñ¥½¸ˆ°4(€€€€€€‰•Ù•±½Áµ•¹Ñ…°‘¥Í½É‘•ÉÌˆ4(€€€t°4(€€€€‰5¥É½‰¥½±½ä…¹Y¥É½±½äˆèl4(€€€€€€‰	…Ñ•É¥…°•±°ÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰5¥É½‰¥…°É½ÝÑ ˆ°4(€€€€€€‰5¥É½‰¥…°µ•Ñ…‰½±¥Í´ˆ°4(€€€€€€‰5¥É½‰¥…°•¹•Ñ¥Ìˆ°4(€€€€€€‰Y¥É½±½äˆ°4(€€€€€€‰A…Ñ¡½•¹•Í¥Ì…¹Ù¥ÉÕ±•¹”ˆ°4(€€€€€€‰¹Ñ¥µ¥É½‰¥…±Ì…¹É•Í¥ÍÑ…¹”ˆ°4(€€€€€€‰5¥É½‰¥…°•½±½äˆ4(€€€t°4(€€€€‰%µµÕ¹½±½äˆèl4(€€€€€€‰%¹¹…Ñ”¥µµÕ¹¥Ñäˆ°4(€€€€€€‰‘…ÁÑ¥Ù”¥µµÕ¹¥Ñäˆ°4(€€€€€€‰¹Ñ¥‰½‘¥•Ì…¹…¹Ñ¥•¹Ìˆ°4(€€€€€€‰5…©½È¡¥ÍÑ½½µÁ…Ñ¥‰¥±¥Ñä½µÁ±•àˆ°4(€€€€€€‰Y…¥¹…Ñ¥½¸…¹¥µµÕ¹½±½¥…°µ•µ½Éäˆ°4(€€€€€€‰!åÁ•ÉÍ•¹Í¥Ñ¥Ù¥Ñä…¹…ÕÑ½¥µµÕ¹¥Ñäˆ°4(€€€€€€‰%µµÕ¹½‘•™¥¥•¹äˆ°4(€€€€€€‰%µµÕ¹½±½¥…°…ÍÍ…åÌˆ4(€€€t°4(€€€€‰9•ÕÉ½Í¥•¹”…¹	•¡…Ù¥½Èˆèl4(€€€€€€‰9•ÕÉ½¸ÍÑÉÕÑÕÉ”…¹™Õ¹Ñ¥½¸ˆ°4(€€€€€€‰5•µ‰É…¹”Á½Ñ•¹Ñ¥…±Ì…¹…Ñ¥½¸Á½Ñ•¹Ñ¥…±Ìˆ°4(€€€€€€‰Må¹…ÁÑ¥ŒÑÉ…¹Íµ¥ÍÍ¥½¸ˆ°4(€€€€€€‰M•¹Í½ÉäÍåÍÑ•µÌˆ°4(€€€€€€‰5½Ñ½ÈÍåÍÑ•µÌˆ°4(€€€€€€‰	É…¥¸É•¥½¹Ì…¹¥ÉÕ¥ÑÌˆ°4(€€€€€€‰1•…É¹¥¹œ…¹Á±…ÍÑ¥¥Ñäˆ°4(€€€€€€‰	•¡…Ù¥½É…°‰¥½±½äˆ4(€€€t°4(€€€€‰A±…¹Ð	¥½±½äˆèl4(€€€€€€‰A±…¹Ð•±±Ì…¹Ñ¥ÍÍÕ•Ìˆ°4(€€€€€€‰A¡½Ñ½Íå¹Ñ¡•Í¥Ìˆ°4(€€€€€€‰A±…¹ÐÝ…Ñ•È…¹¹ÕÑÉ¥•¹ÐÑÉ…¹ÍÁ½ÉÐˆ°4(€€€€€€‰A±…¹ÐÉ½ÝÑ …¹¡½Éµ½¹•Ìˆ°4(€€€€€€‰A±…¹ÐÉ•ÁÉ½‘ÕÑ¥½¸ˆ°4(€€€€€€‰A±…¹ÐÉ•ÍÁ½¹Í•ÌÑ¼•¹Ù¥É½¹µ•¹Ðˆ°4(€€€€€€‰A±…¹Ð‘¥Ù•ÉÍ¥Ñä…¹±…ÍÍ¥™¥…Ñ¥½¸ˆ°4(€€€€€€‰A±…¹Ð‰¥½Ñ•¡¹½±½äˆ4(€€€t°4(€€€€‰	¥½¡•µ¥ÍÑÉä…¹5•Ñ…‰½±¥Í´ˆèl4(€€€€€€‰	¥½µ½±•Õ±•Ìˆ°4(€€€€€€‰AÉ½Ñ•¥¸ÍÑÉÕÑÕÉ”…¹™Õ¹Ñ¥½¸ˆ°4(€€€€€€‰¹éåµ”­¥¹•Ñ¥Ìˆ°4(€€€€€€‰•±±Õ±…ÈÉ•ÍÁ¥É…Ñ¥½¸ˆ°4(€€€€€€‰•Éµ•¹Ñ…Ñ¥½¸…¹…¹…•É½‰¥Œµ•Ñ…‰½±¥Í´ˆ°4(€€€€€€‰A¡½Ñ½Íå¹Ñ¡•Ñ¥Œµ•Ñ…‰½±¥Í´ˆ°4(€€€€€€‰5•Ñ…‰½±¥ŒÉ•Õ±…Ñ¥½¸ˆ°4(€€€€€€‰	¥½•¹•É•Ñ¥Ìˆ4(€€€t°4(€€€€‰	¥½¥¹™½Éµ…Ñ¥Ì…¹½µÁÕÑ…Ñ¥½¹…°	¥½±½äˆèl4(€€€€€€‰M•ÅÕ•¹”…±¥¹µ•¹Ðˆ°4(€€€€€€‰•¹½µ”…¹¹½Ñ…Ñ¥½¸ˆ°4(€€€€€€‰A¡å±½•¹½µ¥Œ…¹…±åÍ¥Ìˆ°4(€€€€€€‰QÉ…¹ÍÉ¥ÁÑ½µ¥Ìˆ°4(€€€€€€‰AÉ½Ñ•½µ¥Ìˆ°4(€€€€€€‰	¥½±½¥…°‘…Ñ…‰…Í•Ì…¹¥‘•¹Ñ¥™¥•ÉÌˆ°4(€€€€€€‰9•ÑÝ½É¬‰¥½±½äˆ°4(€€€€€€‰½µÁÕÑ…Ñ¥½¹…°µ½‘•±¥¹œˆ4(€€€t°4(€€€€‰áÁ•É¥µ•¹Ñ…°	¥½±½ä…¹	¥½ÍÑ…Ñ¥ÍÑ¥Ìˆèl4(€€€€€€‰áÁ•É¥µ•¹Ñ…°‘•Í¥¸ˆ°4(€€€€€€‰5¥É½Í½Áä…¹¥µ…¥¹œˆ°4(€€€€€€‰1…‰½É…Ñ½Éä…ÍÍ…åÌˆ°4(€€€€€€‰…Ñ„Ù¥ÍÕ…±¥é…Ñ¥½¸ˆ°4(€€€€€€‰	¥½ÍÑ…Ñ¥ÍÑ¥…°¥¹™•É•¹”ˆ°4(€€€€€€‰áÁ•É¥µ•¹Ñ…°½¹ÑÉ½±Ì…¹Ù…±¥‘¥Ñäˆ°4(€€€€€€‰½Í”µÉ•ÍÁ½¹Í”…¹É•ÍÁ½¹Í”ÕÉÙ•Ìˆ°4(€€€€€€‰5•…ÍÕÉ•µ•¹Ð•ÉÉ½È…¹Õ¹•ÉÑ…¥¹Ñäˆ4(€€€t°4(€€€€‰Q…á½¹½µä…¹	¥½‘¥Ù•ÉÍ¥Ñäˆèl4(€€€€€€‰	¥½±½¥…°±…ÍÍ¥™¥…Ñ¥½¸ˆ°4(€€€€€€‰MÁ•¥•Ì½¹•ÁÑÌˆ°4(€€€€€€‰AÉ½­…Éå½Ñ¥Œ‘¥Ù•ÉÍ¥Ñäˆ°4(€€€€€€‰AÉ½Ñ¥ÍÐ…¹™Õ¹…°‘¥Ù•ÉÍ¥Ñäˆ°4(€€€€€€‰¹¥µ…°‘¥Ù•ÉÍ¥Ñäˆ°4(€€€€€€‰A±…¹Ð‘¥Ù•ÉÍ¥Ñäˆ°4(€€€€€€‰	¥½‘¥Ù•ÉÍ¥Ñäµ•ÑÉ¥Ìˆ°4(€€€€€€‰%‘•¹Ñ¥™¥…Ñ¥½¸­•åÌ…¹‘¥…¹½ÍÑ¥ŒÑÉ…¥ÑÌˆ4(€€€t4(€ô°4(€€‰¡•µ¥ÍÑÉäˆèì4(€€€€‰•¹•É…°¡•µ¥ÍÑÉä…¹5•…ÍÕÉ•µ•¹Ðˆèl4(€€€€€€‰U¹¥ÑÌ°µ•…ÍÕÉ•µ•¹Ð°…¹Í¥¹¥™¥…¹Ð™¥ÕÉ•Ìˆ°4(€€€€€€‰5½±•Ì…¹µ½±…ÈÅÕ…¹Ñ¥Ñ¥•Ìˆ°4(€€€€€€‰¡•µ¥…°™½ÉµÕ±…Ì…¹¹½µ•¹±…ÑÕÉ”ˆ°4(€€€€€€‰¡•µ¥…°½µÁ½Í¥Ñ¥½¸ˆ°4(€€€€€€‰1…‰½É…Ñ½ÉäÅÕ…¹Ñ¥Ñ¥•Ì…¹ÁÉ•Á…É…Ñ¥½¸ˆ°4(€€€€€€‰¡•µ¥…°±…ÍÍ¥™¥…Ñ¥½¸ˆ°4(€€€€€€‰%¹ÑÉ½‘ÕÑ½Éä¡•µ¥…°µ½‘•±¥¹œˆ4(€€€t°4(€€€€‰Ñ½µ¥ŒMÑÉÕÑÕÉ”…¹A•É¥½‘¥¥Ñäˆèl4(€€€€€€‰Ñ½µ¥ŒÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰±•ÑÉ½¸½¹™¥ÕÉ…Ñ¥½¹Ìˆ°4(€€€€€€‰EÕ…¹ÑÕ´¹Õµ‰•ÉÌ…¹½É‰¥Ñ…±Ìˆ°4(€€€€€€‰A•É¥½‘¥ŒÑÉ•¹‘Ìˆ°4(€€€€€€‰%Í½Ñ½Á•Ì…¹µ…ÍÌÍÁ•ÑÉ½µ•ÑÉäˆ°4(€€€€€€‰A¡½Ñ½•±•ÑÉ½¸…¹…Ñ½µ¥ŒÍÁ•ÑÉ„ˆ°4(€€€€€€‰A•É¥½‘¥Œ±…ÍÍ¥™¥…Ñ¥½¸ˆ4(€€€t°4(€€€€‰¡•µ¥…°	½¹‘¥¹œ…¹5½±•Õ±…ÈMÑÉÕÑÕÉ”ˆèl4(€€€€€€‰1•Ý¥ÌÍÑÉÕÑÕÉ•Ìˆ°4(€€€€€€‰YMAH…¹µ½±•Õ±…È•½µ•ÑÉäˆ°4(€€€€€€‰	½¹Á½±…É¥Ñä…¹µ½±•Õ±…ÈÁ½±…É¥Ñäˆ°4(€€€€€€‰%¹Ñ•Éµ½±•Õ±…È™½É•Ìˆ°4(€€€€€€‰	½¹½É‘•È…¹‰½¹ÍÑÉ•¹Ñ ˆ°4(€€€€€€‰Y…±•¹”‰½¹…¹¡å‰É¥‘¥é…Ñ¥½¸µ½‘•±Ìˆ°4(€€€€€€‰5½±•Õ±…È½É‰¥Ñ…°Ñ¡•½Éäˆ°4(€€€€€€‰MÑÉÕÑÕÉ”µÁÉ½Á•ÉÑäÉ•±…Ñ¥½¹Í¡¥ÁÌˆ4(€€€t°4(€€€€‰MÑ½¥¡¥½µ•ÑÉä…¹¡•µ¥…°I•…Ñ¥½¹Ìˆèl4(€€€€€€‰	…±…¹¥¹œ¡•µ¥…°•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰I•…Ñ¥½¸ÍÑ½¥¡¥½µ•ÑÉäˆ°4(€€€€€€‰1¥µ¥Ñ¥¹œÉ•…Ñ…¹ÑÌ…¹•á•ÍÌÉ•…•¹ÑÌˆ°4(€€€€€€‰A•É•¹Ðå¥•±…¹ÁÕÉ¥Ñäˆ°4(€€€€€€‰I•…Ñ¥½¸±…ÍÍ¥™¥…Ñ¥½¸ˆ°4(€€€€€€‰9•Ð¥½¹¥Œ•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰½µ‰ÕÍÑ¥½¸…¹…±åÍ¥Ìˆ°4(€€€€€€‰…ÌÍÑ½¥¡¥½µ•ÑÉäˆ4(€€€t°4(€€€€‰MÑ…Ñ•Ì½˜5…ÑÑ•È…¹A¡…Í”	•¡…Ù¥½Èˆèl4(€€€€€€‰…Ì±…ÝÌˆ°4(€€€€€€‰…Ìµ¥áÑÕÉ•Ì…¹Á…ÉÑ¥…°ÁÉ•ÍÍÕÉ•Ìˆ°4(€€€€€€‰I•…°…Í•Ìˆ°4(€€€€€€‰1¥ÅÕ¥‘Ì…¹Í½±¥‘Ìˆ°4(€€€€€€‰A¡…Í”¡…¹•Ìˆ°4(€€€€€€‰A¡…Í”‘¥…É…µÌˆ°4(€€€€€€‰ÉåÍÑ…±±¥¹”Í½±¥‘Ìˆ°4(€€€€€€‰½±±¥…Ñ¥Ù”Á¡…Í”‰•¡…Ù¥½Èˆ4(€€€t°4(€€€€‰M½±ÕÑ¥½¹Ì…¹5¥áÑÕÉ•Ìˆèl4(€€€€€€‰½¹•¹ÑÉ…Ñ¥½¸Õ¹¥ÑÌˆ°4(€€€€€€‰¥±ÕÑ¥½¸…¹µ¥á¥¹œˆ°4(€€€€€€‰M½±Õ‰¥±¥Ñä…¹Í…ÑÕÉ…Ñ¥½¸ˆ°4(€€€€€€‰±•ÑÉ½±åÑ•Ì…¹Í½±ÕÑ¥½¸½¹‘ÕÑ¥Ù¥Ñäˆ°4(€€€€€€‰½±±¥…Ñ¥Ù”ÁÉ½Á•ÉÑ¥•Ìˆ°4(€€€€€€‰Ñ¥Ù¥Ñä…¹¹½¸µ¥‘•…°Í½±ÕÑ¥½¹Ìˆ°4(€€€€€€‰A…ÉÑ¥Ñ¥½¹¥¹œ…¹•áÑÉ…Ñ¥½¸ˆ°4(€€€€€€‰M½±Ù•¹Ð…¹Í½±ÕÑ”•™™•ÑÌˆ4(€€€t°4(€€€€‰¡•µ¥…°Q¡•Éµ½‘å¹…µ¥Ìˆèl4(€€€€€€‰Q¡•Éµ½¡•µ¥…°…±Õ±…Ñ¥½¹Ìˆ°4(€€€€€€‰¹Ñ¡…±Áä…¹!•ÍÌÌ±…Üˆ°4(€€€€€€‰¹ÑÉ½Áäˆ°4(€€€€€€‰¥‰‰Ì™É•”•¹•Éäˆ°4(€€€€€€‰Q¡•Éµ½‘å¹…µ¥ŒÍÑ…Ñ”™Õ¹Ñ¥½¹Ìˆ°4(€€€€€€‰A¡…Í”µÑÉ…¹Í¥Ñ¥½¸Ñ¡•Éµ½‘å¹…µ¥Ìˆ°4(€€€€€€‰Q•µÁ•É…ÑÕÉ”‘•Á•¹‘•¹”ˆ°4(€€€€€€‰MÑ…Ñ¥ÍÑ¥…°Ñ¡•Éµ½‘å¹…µ¥Ìˆ4(€€€t°4(€€€€‰¡•µ¥…°-¥¹•Ñ¥Ìˆèl4(€€€€€€‰I•…Ñ¥½¸É…Ñ•Ìˆ°4(€€€€€€‰I…Ñ”±…ÝÌ…¹É•…Ñ¥½¸½É‘•Èˆ°4(€€€€€€‰%¹Ñ•É…Ñ•É…Ñ”±…ÝÌˆ°4(€€€€€€‰!…±˜µ±¥™”…¹±¥™•Ñ¥µ”ˆ°4(€€€€€€‰ÉÉ¡•¹¥ÕÌ‰•¡…Ù¥½Èˆ°4(€€€€€€‰I•…Ñ¥½¸µ•¡…¹¥ÍµÌˆ°4(€€€€€€‰MÑ•…‘äµÍÑ…Ñ”…¹ÁÉ”µ•ÅÕ¥±¥‰É¥Õ´…ÁÁÉ½á¥µ…Ñ¥½¹Ìˆ°4(€€€€€€‰…Ñ…±åÍ¥Ì­¥¹•Ñ¥Ìˆ4(€€€t°4(€€€€‰¡•µ¥…°ÅÕ¥±¥‰É¥Õ´ˆèl4(€€€€€€‰ÅÕ¥±¥‰É¥Õ´½¹ÍÑ…¹ÑÌˆ°4(€€€€€€‰I•…Ñ¥½¸ÅÕ½Ñ¥•¹Ð…¹‘¥É•Ñ¥½¸ˆ°4(€€€€€€‰ÅÕ¥±¥‰É¥Õ´½µÁ½Í¥Ñ¥½¸ˆ°4(€€€€€€‰1”¡qÔÀÁ”ÉÑ•±¥•ÈÌÁÉ¥¹¥Á±”ˆ°4(€€€€€€‰!•Ñ•É½•¹•½ÕÌ•ÅÕ¥±¥‰É¥„ˆ°4(€€€€€€‰½ÕÁ±••ÅÕ¥±¥‰É¥„ˆ°4(€€€€€€‰Q•µÁ•É…ÑÕÉ”‘•Á•¹‘•¹”½˜•ÅÕ¥±¥‰É¥Õ´ˆ°4(€€€€€€‰ÅÕ¥±¥‰É¥Õ´…ÁÁÉ½á¥µ…Ñ¥½¹Ìˆ4(€€€t°4(€€€€‰¥‘Ì°	…Í•Ì°…¹ÅÕ•½ÕÌÅÕ¥±¥‰É¥„ˆèl4(€€€€€€‰¥µ‰…Í”‘•™¥¹¥Ñ¥½¹Ì…¹ÍÑÉ•¹Ñ ˆ°4(€€€€€€‰Á …¹Á= …±Õ±…Ñ¥½¹Ìˆ°4(€€€€€€‰]•…¬…¥…¹Ý•…¬‰…Í”•ÅÕ¥±¥‰É¥„ˆ°4(€€€€€€‰	Õ™™•ÉÌˆ°4(€€€€€€‰¥µ‰…Í”Ñ¥ÑÉ…Ñ¥½¹Ìˆ°4(€€€€€€‰A½±åÁÉ½Ñ¥Œ…¥‘Ì…¹‰…Í•Ìˆ°4(€€€€€€‰M½±Õ‰¥±¥Ñä•ÅÕ¥±¥‰É¥„ˆ°4(€€€€€€‰½µÁ±•àµ¥½¸•ÅÕ¥±¥‰É¥„ˆ4(€€€t°4(€€€€‰±•ÑÉ½¡•µ¥ÍÑÉäˆèl4(€€€€€€‰=á¥‘…Ñ¥½¸ÍÑ…Ñ•Ì…¹É•‘½à±…ÍÍ¥™¥…Ñ¥½¸ˆ°4(€€€€€€‰	…±…¹¥¹œÉ•‘½àÉ•…Ñ¥½¹Ìˆ°4(€€€€€€‰…±Ù…¹¥Œ•±±Ìˆ°4(€€€€€€‰MÑ…¹‘…ÉÉ•‘ÕÑ¥½¸Á½Ñ•¹Ñ¥…±Ìˆ°4(€€€€€€‰9•É¹ÍÐ•ÅÕ…Ñ¥½¸ˆ°4(€€€€€€‰±•ÑÉ½±åÍ¥Ìˆ°4(€€€€€€‰±•ÑÉ½¡•µ¥…°Ñ¡•Éµ½‘å¹…µ¥Ìˆ°4(€€€€€€‰	…ÑÑ•É¥•Ì°½ÉÉ½Í¥½¸°…¹…ÁÁ±¥••±±Ìˆ4(€€€t°4(€€€€‰=É…¹¥Œ¡•µ¥ÍÑÉäˆèl4(€€€€€€‰MÑÉÕÑÕÉ”…¹¹½µ•¹±…ÑÕÉ”ˆ°4(€€€€€€‰Õ¹Ñ¥½¹…°É½ÕÀ¡•µ¥ÍÑÉäˆ°4(€€€€€€‰%Í½µ•É¥Í´ˆ°4(€€€€€€‰MÑ•É•½¡•µ¥ÍÑÉäˆ°4(€€€€€€‰I•…Ñ¥½¸µ•¡…¹¥ÍµÌˆ°4(€€€€€€‰MÕ‰ÍÑ¥ÑÕÑ¥½¸…¹•±¥µ¥¹…Ñ¥½¸É•…Ñ¥½¹Ìˆ°4(€€€€€€‰‘‘¥Ñ¥½¸…¹…É½µ…Ñ¥ŒÉ•…Ñ¥½¹Ìˆ°4(€€€€€€‰…É‰½¹å°…¹…É‰½áå±¥Œ…¥‘•É¥Ù…Ñ¥Ù”¡•µ¥ÍÑÉäˆ°4(€€€€€€‰MÁ•ÑÉ½Í½Á¥ŒÍÑÉÕÑÕÉ”‘•Ñ•Éµ¥¹…Ñ¥½¸ˆ°4(€€€€€€‰Må¹Ñ¡•Í¥Ì…¹É•ÑÉ½Íå¹Ñ¡•Í¥Ìˆ4(€€€t°4(€€€€‰%¹½É…¹¥Œ…¹½½É‘¥¹…Ñ¥½¸¡•µ¥ÍÑÉäˆèl4(€€€€€€‰5…¥¸µÉ½ÕÀ¡•µ¥ÍÑÉäˆ°4(€€€€€€‰QÉ…¹Í¥Ñ¥½¸µ•Ñ…°¡•µ¥ÍÑÉäˆ°4(€€€€€€‰½½É‘¥¹…Ñ¥½¸½µÁ½Õ¹‘Ìˆ°4(€€€€€€‰ÉåÍÑ…°™¥•±…¹±¥…¹™¥•±Ñ¡•½Éäˆ°4(€€€€€€‰=É…¹½µ•Ñ…±±¥Œ¡•µ¥ÍÑÉäˆ°4(€€€€€€‰	¥½¥¹½É…¹¥Œ¡•µ¥ÍÑÉäˆ°4(€€€€€€‰M½±¥µÍÑ…Ñ”¥¹½É…¹¥Œ¡•µ¥ÍÑÉäˆ°4(€€€€€€‰%¹½É…¹¥ŒÉ•…Ñ¥½¸µ•¡…¹¥ÍµÌˆ4(€€€t°4(€€€€‰¹…±åÑ¥…°¡•µ¥ÍÑÉäˆèl4(€€€€€€‰EÕ…¹Ñ¥Ñ…Ñ¥Ù”…¹…±åÍ¥Ìˆ°4(€€€€€€‰…±¥‰É…Ñ¥½¸…¹ÍÑ…¹‘…É‘¥é…Ñ¥½¸ˆ°4(€€€€€€‰Q¥ÑÉ¥µ•ÑÉ¥Œ…¹…±åÍ¥Ìˆ°4(€€€€€€‰É…Ù¥µ•ÑÉ¥Œ…¹…±åÍ¥Ìˆ°4(€€€€€€‰MÁ•ÑÉ½Í½Á¥Œ…¹…±åÍ¥Ìˆ°4(€€€€€€‰¡É½µ…Ñ½É…Á¡äˆ°4(€€€€€€‰±•ÑÉ½…¹…±åÑ¥…°µ•Ñ¡½‘Ìˆ°4(€€€€€€‰ÉÉ½È°Õ¹•ÉÑ…¥¹Ñä°…¹ÍÑ…Ñ¥ÍÑ¥Ìˆ°4(€€€€€€‰M…µÁ±¥¹œ…¹Í…µÁ±”ÁÉ•Á…É…Ñ¥½¸ˆ4(€€€t°4(€€€€‰A¡åÍ¥…°¡•µ¥ÍÑÉä…¹MÁ•ÑÉ½Í½Áäˆèl4(€€€€€€‰EÕ…¹ÑÕ´¡•µ¥ÍÑÉäˆ°4(€€€€€€‰5½±•Õ±…È½É‰¥Ñ…°…¹•±•ÑÉ½¹¥ŒÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰I½Ñ…Ñ¥½¹…°…¹Ù¥‰É…Ñ¥½¹…°ÍÁ•ÑÉ½Í½Áäˆ°4(€€€€€€‰±•ÑÉ½¹¥ŒÍÁ•ÑÉ½Í½Áäˆ°4(€€€€€€‰5…¹•Ñ¥ŒÉ•Í½¹…¹”ÍÁ•ÑÉ½Í½Áäˆ°4(€€€€€€‰MÑ…Ñ¥ÍÑ¥…°µ•¡…¹¥Ìˆ°4(€€€€€€‰5½±•Õ±…ÈÑ¡•Éµ½‘å¹…µ¥Ìˆ°4(€€€€€€‰MÕÉ™…”…¹¥¹Ñ•É™…¥…°¡•µ¥ÍÑÉäˆ4(€€€t°4(€€€€‰	¥½¡•µ¥ÍÑÉä…¹¡•µ¥…°	¥½±½äˆèl4(€€€€€€‰	¥½µ½±•Õ±…ÈÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰AÉ½Ñ•¥¸¡•µ¥ÍÑÉäˆ°4(€€€€€€‰¹éåµ”­¥¹•Ñ¥Ìˆ°4(€€€€€€‰	¥½¡•µ¥…°Ñ¡•Éµ½‘å¹…µ¥Ìˆ°4(€€€€€€‰5•Ñ…‰½±¥ŒÁ…Ñ¡Ý…åÌˆ°4(€€€€€€‰¥µ‰…Í”‰•¡…Ù¥½È¥¸‰¥½µ½±•Õ±•Ìˆ°4(€€€€€€‰1¥…¹‰¥¹‘¥¹œ…¹½½Á•É…Ñ¥Ù¥Ñäˆ°4(€€€€€€‰¡•µ¥…°‰¥½±½äµ•Ñ¡½‘Ìˆ4(€€€t°4(€€€€‰5…Ñ•É¥…±Ì°A½±åµ•È°…¹M½±¥µMÑ…Ñ”¡•µ¥ÍÑÉäˆèl4(€€€€€€‰A½±åµ•È¡•µ¥ÍÑÉäˆ°4(€€€€€€‰A½±åµ•ÈÁÉ½Á•ÉÑ¥•Ìˆ°4(€€€€€€‰M½±¥µÍÑ…Ñ”ÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰±•ÑÉ½¹¥Œµ…Ñ•É¥…±Ìˆ°4(€€€€€€‰9…¹½µ…Ñ•É¥…±Ìˆ°4(€€€€€€‰5…Ñ•É¥…±Ì¡…É…Ñ•É¥é…Ñ¥½¸ˆ°4(€€€€€€‰•É…µ¥Œ…¹¥½¹¥Œµ…Ñ•É¥…±Ìˆ°4(€€€€€€‰Õ¹Ñ¥½¹…°…¹Í½™Ðµ…Ñ•É¥…±Ìˆ4(€€€t°4(€€€€‰½µÁÕÑ…Ñ¥½¹…°…¹Q¡•½É•Ñ¥…°¡•µ¥ÍÑÉäˆèl4(€€€€€€‰±•ÑÉ½¹¥ŒÍÑÉÕÑÕÉ”µ•Ñ¡½‘Ìˆ°4(€€€€€€‰5½±•Õ±…Èµ•¡…¹¥Ìˆ°4(€€€€€€‰5½±•Õ±…È‘å¹…µ¥Ìˆ°4(€€€€€€‰5½¹Ñ”…É±¼µ•Ñ¡½‘Ìˆ°4(€€€€€€‰A½Ñ•¹Ñ¥…°•¹•ÉäÍÕÉ™…•Ìˆ°4(€€€€€€‰½µÁÕÑ…Ñ¥½¹…°Ñ¡•Éµ½¡•µ¥ÍÑÉäˆ°4(€€€€€€‰¡•µ¥¹™½Éµ…Ñ¥Ìˆ°4(€€€€€€‰Q¡•½É•Ñ¥…°µ½‘•°Í•±•Ñ¥½¸ˆ4(€€€t4(€ô°4(€€‰A¡åÍ¥Ìˆèì4(€€€€‰5•…ÍÕÉ•µ•¹Ð°U¹¥ÑÌ°…¹áÁ•É¥µ•¹Ñ…°A¡åÍ¥Ìˆèl4(€€€€€€‰U¹¥ÑÌ…¹‘¥µ•¹Í¥½¹…°…¹…±åÍ¥Ìˆ°4(€€€€€€‰M¥¹¥™¥…¹Ð™¥ÕÉ•Ì…¹Õ¹•ÉÑ…¥¹Ñäˆ°4(€€€€€€‰áÁ•É¥µ•¹Ñ…°‘•Í¥¸…¹½¹ÑÉ½±Ìˆ°4(€€€€€€‰…Ñ„…¹…±åÍ¥Ì…¹™¥ÑÑ¥¹œˆ°4(€€€€€€‰%¹ÍÑÉÕµ•¹Ñ…Ñ¥½¸…¹Í•¹Í½ÉÌˆ°4(€€€€€€‰ÉÉ½È…¹…±åÍ¥Ìˆ°4(€€€€€€‰A¡åÍ¥…°•ÍÑ¥µ…Ñ¥½¸ˆ°4(€€€€€€‰5½‘•°Ù…±¥‘…Ñ¥½¸ˆ4(€€€t°4(€€€€‰-¥¹•µ…Ñ¥Ì…¹å¹…µ¥Ìˆèl4(€€€€€€‰=¹”µ‘¥µ•¹Í¥½¹…°­¥¹•µ…Ñ¥Ìˆ°4(€€€€€€‰QÝ¼´…¹Ñ¡É•”µ‘¥µ•¹Í¥½¹…°­¥¹•µ…Ñ¥Ìˆ°4(€€€€€€‰9•ÝÑ½¸Ì±…ÝÌˆ°4(€€€€€€‰É¥Ñ¥½¸…¹½¹Ñ…Ð™½É•Ìˆ°4(€€€€€€‰¥ÉÕ±…Èµ½Ñ¥½¸ˆ°4(€€€€€€‰½¹ÍÑÉ…¥¹Ð‘å¹…µ¥Ìˆ°4(€€€€€€‰É…œ…¹É•Í¥ÍÑ¥Ù”™½É•Ìˆ°4(€€€€€€‰9½¸µ¥¹•ÉÑ¥…°™É…µ•Ìˆ4(€€€t°4(€€€€‰¹•Éä°5½µ•¹ÑÕ´°…¹I½Ñ…Ñ¥½¹…°5•¡…¹¥Ìˆèl4(€€€€€€‰]½É¬…¹­¥¹•Ñ¥Œ•¹•Éäˆ°4(€€€€€€‰A½Ñ•¹Ñ¥…°•¹•Éä…¹½¹Í•ÉÙ…Ñ¥Ù”™½É•Ìˆ°4(€€€€€€‰½¹Í•ÉÙ…Ñ¥½¸½˜µ•¡…¹¥…°•¹•Éäˆ°4(€€€€€€‰A½Ý•È…¹•™™¥¥•¹äˆ°4(€€€€€€‰1¥¹•…Èµ½µ•¹ÑÕ´…¹¥µÁÕ±Í”ˆ°4(€€€€€€‰½±±¥Í¥½¹Ì…¹•áÁ±½Í¥½¹Ìˆ°4(€€€€€€‰I½Ñ…Ñ¥½¹…°­¥¹•µ…Ñ¥Ì…¹‘å¹…µ¥Ìˆ°4(€€€€€€‰5½µ•¹Ð½˜¥¹•ÉÑ¥„ˆ°4(€€€€€€‰¹Õ±…Èµ½µ•¹ÑÕ´ˆ°4(€€€€€€‰MÑ…Ñ¥Œ•ÅÕ¥±¥‰É¥Õ´ˆ4(€€€t°4(€€€€‰=Í¥±±…Ñ¥½¹Ì°]…Ù•Ì°…¹½ÕÍÑ¥Ìˆèl4(€€€€€€‰M¥µÁ±”¡…Éµ½¹¥Œµ½Ñ¥½¸ˆ°4(€€€€€€‰…µÁ•…¹‘É¥Ù•¸½Í¥±±…Ñ¥½¹Ìˆ°4(€€€€€€‰5•¡…¹¥…°Ý…Ù•Ìˆ°4(€€€€€€‰MÕÁ•ÉÁ½Í¥Ñ¥½¸…¹¥¹Ñ•É™•É•¹”ˆ°4(€€€€€€‰M½Õ¹Ý…Ù•Ìˆ°4(€€€€€€‰]…Ù”ÁÉ½Á……Ñ¥½¸ˆ°4(€€€€€€‰½ÕÉ¥•È…¹¹½Éµ…°µ½‘•Ìˆ°4(€€€€€€‰9½¹±¥¹•…ÈÝ…Ù•Ìˆ4(€€€t°4(€€€€‰Q¡•Éµ½‘å¹…µ¥Ì…¹MÑ…Ñ¥ÍÑ¥…°A¡åÍ¥Ìˆèl4(€€€€€€‰Q•µÁ•É…ÑÕÉ”…¹¡•…Ðˆ°4(€€€€€€‰Q¡•Éµ…°•áÁ…¹Í¥½¸ˆ°4(€€€€€€‰%‘•…°…Í•Ìˆ°4(€€€€€€‰Q¡•Éµ½‘å¹…µ¥ŒÁÉ½•ÍÍ•Ìˆ°4(€€€€€€‰¥ÉÍÐ±…Ü½˜Ñ¡•Éµ½‘å¹…µ¥Ìˆ°4(€€€€€€‰¹ÑÉ½Áä…¹Í•½¹±…Üˆ°4(€€€€€€‰!•…Ð•¹¥¹•Ì…¹É•™É¥•É…Ñ½ÉÌˆ°4(€€€€€€‰MÑ…Ñ¥ÍÑ¥…°µ•¡…¹¥Ìˆ4(€€€t°4(€€€€‰±•ÑÉ¥¥Ñä…¹5…¹•Ñ¥Í´ˆèl4(€€€€€€‰±•ÑÉ½ÍÑ…Ñ¥Ìˆ°4(€€€€€€‰±•ÑÉ¥ŒÁ½Ñ•¹Ñ¥…°ˆ°4(€€€€€€‰…ÕÍÌÌ±…Üˆ°4(€€€€€€‰…Á…¥Ñ…¹”…¹‘¥•±•ÑÉ¥Ìˆ°4(€€€€€€‰±•ÑÉ¥ŒÕÉÉ•¹Ð…¹É•Í¥ÍÑ…¹”ˆ°4(€€€€€€‰5…¹•Ñ¥Œ™½É•Ì…¹™¥•±‘Ìˆ°4(€€€€€€‰µÁqÔÀÁ”áÉ”Ì±…Ü…¹	¥½ÐµM…Ù…ÉÐ±…Üˆ°4(€€€€€€‰±•ÑÉ½µ…¹•Ñ¥Œ¥¹‘ÕÑ¥½¸ˆ°4(€€€€€€‰5…áÝ•±°Ì•ÅÕ…Ñ¥½¹Ìˆ4(€€€t°4(€€€€‰¥ÉÕ¥ÑÌ…¹±•ÑÉ½¹¥Ìˆèl4(€€€€€€‰¥ÉÕ¥ÑÌˆ°4(€€€€€€‰I°I0°…¹I1¥ÉÕ¥ÑÌˆ°4(€€€€€€‰¥ÉÕ¥ÑÌˆ°4(€€€€€€‰¥ÉÕ¥ÐÁ½Ý•È…¹•¹•Éäˆ°4(€€€€€€‰…Á…¥Ñ½È…¹¥¹‘ÕÑ½È¹•ÑÝ½É­Ìˆ°4(€€€€€€‰¥½‘•Ì…¹Í•µ¥½¹‘ÕÑ½È‘•Ù¥•Ìˆ°4(€€€€€€‰=Á•É…Ñ¥½¹…°…µÁ±¥™¥•È¥ÉÕ¥ÑÌˆ°4(€€€€€€‰M¥¹…°™¥±Ñ•É¥¹œ…¹™É•ÅÕ•¹äÉ•ÍÁ½¹Í”ˆ4(€€€t°4(€€€€‰=ÁÑ¥Ìˆèl4(€€€€€€‰•½µ•ÑÉ¥Œ½ÁÑ¥Ìˆ°4(€€€€€€‰I•™±•Ñ¥½¸…¹µ¥ÉÉ½ÉÌˆ°4(€€€€€€‰I•™É…Ñ¥½¸…¹±•¹Í•Ìˆ°4(€€€€€€‰=ÁÑ¥…°¥¹ÍÑÉÕµ•¹ÑÌˆ°4(€€€€€€‰%¹Ñ•É™•É•¹”ˆ°4(€€€€€€‰¥™™É…Ñ¥½¸ˆ°4(€€€€€€‰A½±…É¥é…Ñ¥½¸ˆ°4(€€€€€€‰]…Ù”½ÁÑ¥Ì…¹½¡•É•¹”ˆ4(€€€t°4(€€€€‰±Õ¥5•¡…¹¥Ì…¹½¹Ñ¥¹ÕÕ´A¡åÍ¥Ìˆèl4(€€€€€€‰±Õ¥ÍÑ…Ñ¥Ìˆ°4(€€€€€€‰	Õ½å…¹äˆ°4(€€€€€€‰±Õ¥™±½Üˆ°4(€€€€€€‰	•É¹½Õ±±¤ÌÁÉ¥¹¥Á±”ˆ°4(€€€€€€‰Y¥Í½Í¥Ñä…¹‘É…œˆ°4(€€€€€€‰MÕÉ™…”Ñ•¹Í¥½¸…¹…Á¥±±…É¥Ñäˆ°4(€€€€€€‰±…ÍÑ¥¥Ñä…¹ÍÑÉ•ÍÌµÍÑÉ…¥¸ˆ°4(€€€€€€‰½¹Ñ¥¹ÕÕ´Ý…Ù•Ì…¹™¥•±‘Ìˆ4(€€€t°4(€€€€‰I•±…Ñ¥Ù¥Ñäˆèl4(€€€€€€‰1½É•¹ÑèÑÉ…¹Í™½Éµ…Ñ¥½¹Ìˆ°4(€€€€€€‰Q¥µ”‘¥±…Ñ¥½¸…¹±•¹Ñ ½¹ÑÉ…Ñ¥½¸ˆ°4(€€€€€€‰I•±…Ñ¥Ù¥ÍÑ¥ŒÙ•±½¥Ñä…‘‘¥Ñ¥½¸ˆ°4(€€€€€€‰I•±…Ñ¥Ù¥ÍÑ¥Œµ½µ•¹ÑÕ´…¹•¹•Éäˆ°4(€€€€€€‰MÁ…•Ñ¥µ”¥¹Ñ•ÉÙ…±Ì…¹…ÕÍ…±¥Ñäˆ°4(€€€€€€‰I•±…Ñ¥Ù¥ÍÑ¥Œ½ÁÁ±•È•™™•Ðˆ°4(€€€€€€‰ÅÕ¥Ù…±•¹”ÁÉ¥¹¥Á±”…¹É…Ù¥Ñ…Ñ¥½¹…°Ñ¥µ”‘¥±…Ñ¥½¸ˆ°4(€€€€€€‰•¹•É…°É•±…Ñ¥Ù¥Ñä‰…Í¥Ìˆ4(€€€t°4(€€€€‰EÕ…¹ÑÕ´5•¡…¹¥Ìˆèl4(€€€€€€‰]…Ù•™Õ¹Ñ¥½¹Ì…¹ÁÉ½‰…‰¥±¥Ñäˆ°4(€€€€€€‰M¡ÉqÔÀÁ˜Ù‘¥¹•È•ÅÕ…Ñ¥½¸ÍåÍÑ•µÌˆ°4(€€€€€€‰=Á•É…Ñ½ÉÌ…¹½‰Í•ÉÙ…‰±•Ìˆ°4(€€€€€€‰¹Õ±…Èµ½µ•¹ÑÕ´…¹ÍÁ¥¸ˆ°4(€€€€€€‰EÕ…¹ÑÕ´ÑÕ¹¹•±¥¹œˆ°4(€€€€€€‰A•ÉÑÕÉ‰…Ñ¥½¸Ñ¡•½Éäˆ°4(€€€€€€‰%‘•¹Ñ¥…°Á…ÉÑ¥±•Ìˆ°4(€€€€€€‰EÕ…¹ÑÕ´¥¹™½Éµ…Ñ¥½¸‰…Í¥Ìˆ4(€€€t°4(€€€€‰Ñ½µ¥Œ°5½±•Õ±…È°…¹=ÁÑ¥…°A¡åÍ¥Ìˆèl4(€€€€€€‰Ñ½µ¥Œ•¹•Éä±•Ù•±Ìˆ°4(€€€€€€‰!å‘É½•¹¥Œ…Ñ½µÌˆ°4(€€€€€€‰¥¹”ÍÑÉÕÑÕÉ”…¹¡åÁ•É™¥¹”ÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰5½±•Õ±…ÈÉ½Ñ…Ñ¥½¸…¹Ù¥‰É…Ñ¥½¸ˆ°4(€€€€€€‰M•±•Ñ¥½¸ÉÕ±•Ìˆ°4(€€€€€€‰1…Í•ÉÌ…¹½ÁÑ¥…°ÁÕµÁ¥¹œˆ°4(€€€€€€‰1¥¡Ðµµ…ÑÑ•È¥¹Ñ•É…Ñ¥½¸ˆ°4(€€€€€€‰MÁ•ÑÉ½Í½Á¥Œ…¹…±åÍ¥Ìˆ4(€€€t°4(€€€€‰9Õ±•…È…¹A…ÉÑ¥±”A¡åÍ¥Ìˆèl4(€€€€€€‰9Õ±•…ÈÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰I…‘¥½…Ñ¥Ù”‘•…äˆ°4(€€€€€€‰9Õ±•…ÈÉ•…Ñ¥½¹Ìˆ°4(€€€€€€‰¥ÍÍ¥½¸…¹™ÕÍ¥½¸ˆ°4(€€€€€€‰I…‘¥…Ñ¥½¸…¹µ…ÑÑ•Èˆ°4(€€€€€€‰A…ÉÑ¥±”±…ÍÍ¥™¥…Ñ¥½¸ˆ°4(€€€€€€‰½¹Í•ÉÙ…Ñ¥½¸±…ÝÌˆ°4(€€€€€€‰MÑ…¹‘…É5½‘•°¥¹Ñ•É…Ñ¥½¹Ìˆ4(€€€t°4(€€€€‰½¹‘•¹Í•5…ÑÑ•È…¹5…Ñ•É¥…±ÌA¡åÍ¥Ìˆèl4(€€€€€€‰ÉåÍÑ…°ÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰	…¹Ñ¡•½Éäˆ°4(€€€€€€‰M•µ¥½¹‘ÕÑ½ÉÌˆ°4(€€€€€€‰A¡½¹½¹Ì…¹±…ÑÑ¥”Ù¥‰É…Ñ¥½¹Ìˆ°4(€€€€€€‰5…¹•Ñ¥Í´ˆ°4(€€€€€€‰MÕÁ•É½¹‘ÕÑ¥Ù¥Ñäˆ°4(€€€€€€‰Q¡•Éµ…°…¹•±•ÑÉ¥…°ÑÉ…¹ÍÁ½ÉÐˆ°4(€€€€€€‰M½™Ðµ…ÑÑ•È…¹Á½±åµ•ÉÌˆ4(€€€t°4(€€€€‰ÍÑÉ½Á¡åÍ¥Ì°½Íµ½±½ä°…¹É…Ù¥Ñ…Ñ¥½¸ˆèl4(€€€€€€‰9•ÝÑ½¹¥…¸É…Ù¥Ñ…Ñ¥½¸ˆ°4(€€€€€€‰=É‰¥Ñ…°µ•¡…¹¥Ìˆ°4(€€€€€€‰MÑ•±±…ÈÁÉ½Á•ÉÑ¥•Ìˆ°4(€€€€€€‰MÑ•±±…È•Ù½±ÕÑ¥½¸ˆ°4(€€€€€€‰…±…á¥•Ì…¹±…É”µÍ…±”ÍÑÉÕÑÕÉ”ˆ°4(€€€€€€‰½Íµ½±½äˆ°4(€€€€€€‰=‰Í•ÉÙ…Ñ¥½¹…°…ÍÑÉ½¹½µäˆ°4(€€€€€€‰½µÁ…Ð½‰©•ÑÌ…¹É•±…Ñ¥Ù¥ÍÑ¥Œ…ÍÑÉ½Á¡åÍ¥Ìˆ4(€€€t°4(€€€€‰A±…Íµ„A¡åÍ¥Ì…¹±•ÑÉ½µ…¹•Ñ¥Œ5•‘¥„ˆèl4(€€€€€€‰A±…Íµ„Á…É…µ•Ñ•ÉÌˆ°4(€€€€€€‰¡…É•µÁ…ÉÑ¥±”µ½Ñ¥½¸ˆ°4(€€€€€€‰5…¹•Ñ½¡å‘É½‘å¹…µ¥Ìˆ°4(€€€€€€‰A±…Íµ„Ý…Ù•Ì…¹¥¹ÍÑ…‰¥±¥Ñ¥•Ìˆ°4(€€€€€€‰±•ÑÉ½µ…¹•Ñ¥ŒÝ…Ù•Ì¥¸µ•‘¥„ˆ°4(€€€€€€‰¥•±•ÑÉ¥Œ…¹µ…¹•Ñ¥Œµ•‘¥„ˆ°4(€€€€€€‰]…Ù•Õ¥‘•Ì…¹…Ù¥Ñ¥•Ìˆ°4(€€€€€€‰MÁ…”…¹™ÕÍ¥½¸Á±…Íµ…Ìˆ4(€€€t4(€ô°4(€€‰5…Ñ¡•µ…Ñ¥Ìˆèì4(€€€€‰±•‰É„ˆèl4(€€€€€€‰A½±å¹½µ¥…°•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰%¹•ÅÕ…±¥Ñ¥•Ìˆ°4(€€€€€€‰M•ÅÕ•¹•Ì…¹É•ÕÉÉ•¹•Ìˆ°4(€€€€€€‰•¹•É…Ñ¥¹œ™Õ¹Ñ¥½¹Ìˆ°4(€€€€€€‰Õ¹Ñ¥½¹…°•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰±•‰É…¥Œ¥‘•¹Ñ¥Ñ¥•Ìˆ°4(€€€€€€‰±…ÍÍ¥…°…±•‰É…¥Œ½¹ÍÑÉÕÑ¥½¹Ìˆ°4(€€€€€€‰±•‰É…¥ŒÁÉ½‰±•´Í½±Ù¥¹œˆ4(€€€t°4(€€€€‰9Õµ‰•ÈQ¡•½Éäˆèl4(€€€€€€‰¥Ù¥Í¥‰¥±¥Ñä…¹ÁÉ¥µ”¹Õµ‰•ÉÌˆ°4(€€€€€€‰½¹ÉÕ•¹•Ìˆ°4(€€€€€€‰¥½Á¡…¹Ñ¥¹”•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰É¥Ñ¡µ•Ñ¥Œ™Õ¹Ñ¥½¹Ìˆ°4(€€€€€€‰½¹Ñ¥¹Õ•™É…Ñ¥½¹Ìˆ°4(€€€€€€‰EÕ…‘É…Ñ¥ŒÉ•Í¥‘Õ•Ìˆ°4(€€€€€€‰Àµ…‘¥Œ…¹Ù…±Õ…Ñ¥½¸µ•Ñ¡½‘Ìˆ°4(€€€€€€‰QÉ…¹Í•¹‘•¹”…¹¥ÉÉ…Ñ¥½¹…±¥Ñäˆ4(€€€t°4(€€€€‰½µ‰¥¹…Ñ½É¥Ìˆèl4(€€€€€€‰½Õ¹Ñ¥¹œÁÉ¥¹¥Á±•Ìˆ°4(€€€€€€‰%¹±ÕÍ¥½¸µ•á±ÕÍ¥½¸ˆ°4(€€€€€€‰A¥•½¹¡½±”ÁÉ¥¹¥Á±”ˆ°4(€€€€€€‰I•ÕÉÉ•¹”É•±…Ñ¥½¹Ìˆ°4(€€€€€€‰•¹•É…Ñ¥¹œ™Õ¹Ñ¥½¹Ìˆ°4(€€€€€€‰áÑÉ•µ…°½µ‰¥¹…Ñ½É¥Ìˆ°4(€€€€€€‰•Í¥¹Ì…¹™¥¹¥Ñ”•½µ•ÑÉ¥•Ìˆ°4(€€€€€€‰AÉ½‰…‰¥±¥ÍÑ¥Œ½µ‰¥¹…Ñ½É¥Ìˆ4(€€€t°4(€€€€‰É…Á Q¡•½Éä…¹¥ÍÉ•Ñ”5…Ñ¡•µ…Ñ¥Ìˆèl4(€€€€€€‰É…Á ½¹¹•Ñ¥Ù¥Ñäˆ°4(€€€€€€‰QÉ••Ì…¹ÍÁ…¹¹¥¹œÑÉ••Ìˆ°4(€€€€€€‰A±…¹…ÈÉ…Á¡Ìˆ°4(€€€€€€‰5…Ñ¡¥¹Ì…¹™±½ÝÌˆ°4(€€€€€€‰É…Á ½±½É¥¹œˆ°4(€€€€€€‰áÑÉ•µ…°É…Á Ñ¡•½Éäˆ°4(€€€€€€‰A…ÉÑ¥…±±ä½É‘•É•Í•ÑÌˆ°4(€€€€€€‰¥¹¥Ñ”…ÕÑ½µ…Ñ„…¹‘¥ÍÉ•Ñ”µ½‘•±Ìˆ4(€€€t°4(€€€€‰1¥¹•…È±•‰É„ˆèl4(€€€€€€‰Y•Ñ½ÈÍÁ…•Ì…¹ÍÕ‰ÍÁ…•Ìˆ°4(€€€€€€‰1¥¹•…Èµ…ÁÌ…¹¡…¹”½˜‰…Í¥Ìˆ°4(€€€€€€‰I…¹¬…¹¹Õ±±¥Ñäˆ°4(€€€€€€‰¥•¹Ù…±Õ•Ì…¹•¥•¹Ù•Ñ½ÉÌˆ°4(€€€€€€‰¥…½¹…±¥é…Ñ¥½¸…¹…¹½¹¥…°™½ÉµÌˆ°4(€€€€€€‰%¹¹•ÈµÁÉ½‘ÕÐÍÁ…•Ìˆ°4(€€€€€€‰EÕ…‘É…Ñ¥Œ™½ÉµÌˆ°4(€€€€€€‰5…ÑÉ¥à™…Ñ½É¥é…Ñ¥½¹Ìˆ4(€€€t°4(€€€€‰‰ÍÑÉ…Ð±•‰É„ˆèl4(€€€€€€‰É½ÕÁÌ…¹ÍÕ‰É½ÕÁÌˆ°4(€€€€€€‰É½ÕÀ…Ñ¥½¹Ì…¹Må±½ÜÑ¡•½Éäˆ°4(€€€€€€‰I¥¹Ì…¹¥‘•…±Ìˆ°4(€€€€€€‰%¹Ñ•É…°‘½µ…¥¹Ì…¹™¥•±‘Ìˆ°4(€€€€€€‰5½‘Õ±•Ìˆ°4(€€€€€€‰A½±å¹½µ¥…°…¹™¥¹¥Ñ”™¥•±•áÑ•¹Í¥½¹Ìˆ°4(€€€€€€‰…±½¥ÌÑ¡•½Éäˆ°4(€€€€€€‰…Ñ•½É¥•Ì…¹™Õ¹Ñ½ÉÌˆ4(€€€t°4(€€€€‰•½µ•ÑÉäˆèl4(€€€€€€‰Õ±¥‘•…¸•½µ•ÑÉäˆ°4(€€€€€€‰AÉ½©•Ñ¥Ù”•½µ•ÑÉäˆ°4(€€€€€€‰™™¥¹”•½µ•ÑÉäˆ°4(€€€€€€‰QÉ…¹Í™½Éµ…Ñ¥½¹Ì…¹Íåµµ•ÑÉ¥•Ìˆ°4(€€€€€€‰½¹¥ŒÍ•Ñ¥½¹Ì…¹ÅÕ…‘É¥Ìˆ°4(€€€€€€‰5•ÑÉ¥Œ•½µ•ÑÉäˆ°4(€€€€€€‰½¹Ù•à•½µ•ÑÉäˆ°4(€€€€€€‰•½µ•ÑÉ¥Œ¥¹•ÅÕ…±¥Ñ¥•Ìˆ4(€€€t°4(€€€€‰Q½Á½±½äˆèl4(€€€€€€‰5•ÑÉ¥ŒÍÁ…•Ìˆ°4(€€€€€€‰Q½Á½±½¥…°ÍÁ…•Ì…¹½¹Ñ¥¹Õ¥Ñäˆ°4(€€€€€€‰½µÁ…Ñ¹•ÍÌ…¹½¹¹•Ñ•‘¹•ÍÌˆ°4(€€€€€€‰M•Á…É…Ñ¥½¸…á¥½µÌˆ°4(€€€€€€‰AÉ½‘ÕÐ…¹ÅÕ½Ñ¥•¹ÐÍÁ…•Ìˆ°4(€€€€€€‰Õ¹‘…µ•¹Ñ…°É½ÕÁÌˆ°4(€€€€€€‰!½µ½±½ä…¹½¡½µ½±½äˆ°4(€€€€€€‰5…¹¥™½±‘Ì…¹Ñ½Á½±½¥…°¥¹Ù…É¥…¹ÑÌˆ4(€€€t°4(€€€€‰I•…°¹…±åÍ¥Ìˆèl4(€€€€€€‰1¥µ¥ÑÌ…¹½¹Ñ¥¹Õ¥Ñäˆ°4(€€€€€€‰M•ÅÕ•¹•Ì…¹Í•É¥•Ì½˜™Õ¹Ñ¥½¹Ìˆ°4(€€€€€€‰¥™™•É•¹Ñ¥…Ñ¥½¸ˆ°4(€€€€€€‰I¥•µ…¹¸¥¹Ñ•É…Ñ¥½¸ˆ°4(€€€€€€‰5•ÑÉ¥ŒµÍÁ…”…¹…±åÍ¥Ìˆ°4(€€€€€€‰5•…ÍÕÉ”…¹1•‰•ÍÕ”¥¹Ñ•É…Ñ¥½¸ˆ°4(€€€€€€‰½ÕÉ¥•ÈÍ•É¥•Ìˆ°4(€€€€€€‰ÁÁÉ½á¥µ…Ñ¥½¸Ñ¡•½É•µÌˆ4(€€€t°4(€€€€‰½µÁ±•à¹…±åÍ¥Ìˆèl4(€€€€€€‰½µÁ±•à‘¥™™•É•¹Ñ¥…Ñ¥½¸ˆ°4(€€€€€€‰…Õ¡ä¥¹Ñ•É…°Ñ¡•½Éäˆ°4(€€€€€€‰A½Ý•È…¹1…ÕÉ•¹ÐÍ•É¥•Ìˆ°4(€€€€€€‰I•Í¥‘Õ•Ì…¹½¹Ñ½ÕÈ¥¹Ñ•É…Ñ¥½¸ˆ°4(€€€€€€‰½¹™½Éµ…°µ…ÁÁ¥¹Ìˆ°4(€€€€€€‰!…Éµ½¹¥Œ™Õ¹Ñ¥½¹Ìˆ°4(€€€€€€‰ÉÕµ•¹ÐÁÉ¥¹¥Á±”…¹Ý¥¹‘¥¹œˆ°4(€€€€€€‰¹…±åÑ¥Œ½¹Ñ¥¹Õ…Ñ¥½¸ˆ4(€€€t°4(€€€€‰Õ¹Ñ¥½¹…°¹…±åÍ¥Ìˆèl4(€€€€€€‰9½Éµ•…¹	…¹… ÍÁ…•Ìˆ°4(€€€€€€‰!¥±‰•ÉÐÍÁ…•Ìˆ°4(€€€€€€‰	½Õ¹‘•±¥¹•…È½Á•É…Ñ½ÉÌˆ°4(€€€€€€‰Õ…±¥Ñä…¹Ý•…¬½¹Ù•É•¹”ˆ°4(€€€€€€‰!…¡¸µ	…¹… Ñ¡•½É•´…ÁÁ±¥…Ñ¥½¹Ìˆ°4(€€€€€€‰MÁ•ÑÉ…°Ñ¡•½Éäˆ°4(€€€€€€‰½µÁ…Ð½Á•É…Ñ½ÉÌˆ°4(€€€€€€‰¥ÍÑÉ¥‰ÕÑ¥½¹Ì…¹•¹•É…±¥é•™Õ¹Ñ¥½¹Ìˆ4(€€€t°4(€€€€‰¥™™•É•¹Ñ¥…°ÅÕ…Ñ¥½¹Ì…¹å¹…µ¥…°MåÍÑ•µÌˆèl4(€€€€€€‰¥ÉÍÐµ½É‘•È½É‘¥¹…Éä‘¥™™•É•¹Ñ¥…°•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰1¥¹•…È½É‘¥¹…Éä‘¥™™•É•¹Ñ¥…°•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰MåÍÑ•µÌ½˜‘¥™™•É•¹Ñ¥…°•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰á¥ÍÑ•¹”…¹Õ¹¥ÅÕ•¹•ÍÌˆ°4(€€€€€€‰	½Õ¹‘…ÉäµÙ…±Õ”ÁÉ½‰±•µÌˆ°4(€€€€€€‰A…ÉÑ¥…°‘¥™™•É•¹Ñ¥…°•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰MÑ…‰¥±¥Ñä…¹‰¥™ÕÉ…Ñ¥½¹Ìˆ°4(€€€€€€‰¥ÍÉ•Ñ”…¹½¹Ñ¥¹Õ½ÕÌ‘å¹…µ¥…°ÍåÍÑ•µÌˆ4(€€€t°4(€€€€‰¥™™•É•¹Ñ¥…°•½µ•ÑÉäˆèl4(€€€€€€‰ÕÉÙ•Ì…¹ÍÕÉ™…•Ìˆ°4(€€€€€€‰Q…¹•¹ÐÍÁ…•Ì…¹‘¥™™•É•¹Ñ¥…±Ìˆ°4(€€€€€€‰I¥•µ…¹¹¥…¸µ•ÑÉ¥Ìˆ°4(€€€€€€‰½¹¹•Ñ¥½¹Ì…¹•½‘•Í¥Ìˆ°4(€€€€€€‰ÕÉÙ…ÑÕÉ”ˆ°4(€€€€€€‰¥™™•É•¹Ñ¥…°™½ÉµÌˆ°4(€€€€€€‰1¥”É½ÕÁÌ…¹1¥”…±•‰É…Ìˆ°4(€€€€€€‰•½µ•ÑÉ¥Œ™±½ÝÌˆ4(€€€t°4(€€€€‰AÉ½‰…‰¥±¥Ñä…¹MÑ…Ñ¥ÍÑ¥Ìˆèl4(€€€€€€‰I…¹‘½´Ù…É¥…‰±•Ì…¹‘¥ÍÑÉ¥‰ÕÑ¥½¹Ìˆ°4(€€€€€€‰áÁ•Ñ…Ñ¥½¸…¹µ½µ•¹ÑÌˆ°4(€€€€€€‰½¹‘¥Ñ¥½¹…°ÁÉ½‰…‰¥±¥Ñä…¹¥¹‘•Á•¹‘•¹”ˆ°4(€€€€€€‰1¥µ¥ÐÑ¡•½É•µÌˆ°4(€€€€€€‰5…É­½Ø¡…¥¹Ì…¹ÁÉ½•ÍÍ•Ìˆ°4(€€€€€€‰ÍÑ¥µ…Ñ¥½¸…¹½¹™¥‘•¹”¥¹Ñ•ÉÙ…±Ìˆ°4(€€€€€€‰!åÁ½Ñ¡•Í¥ÌÑ•ÍÑ¥¹œˆ°4(€€€€€€‰I•É•ÍÍ¥½¸…¹ÍÑ…Ñ¥ÍÑ¥…°µ½‘•±Ìˆ4(€€€t°4(€€€€‰9Õµ•É¥…°…¹½µÁÕÑ…Ñ¥½¹…°5…Ñ¡•µ…Ñ¥Ìˆèl4(€€€€€€‰±½…Ñ¥¹œµÁ½¥¹Ð…É¥Ñ¡µ•Ñ¥Œ…¹•ÉÉ½Èˆ°4(€€€€€€‰I½½Ðµ™¥¹‘¥¹œµ•Ñ¡½‘Ìˆ°4(€€€€€€‰%¹Ñ•ÉÁ½±…Ñ¥½¸…¹…ÁÁÉ½á¥µ…Ñ¥½¸ˆ°4(€€€€€€‰9Õµ•É¥…°±¥¹•…È…±•‰É„ˆ°4(€€€€€€‰9Õµ•É¥…°¥¹Ñ•É…Ñ¥½¸…¹‘¥™™•É•¹Ñ¥…Ñ¥½¸ˆ°4(€€€€€€‰%¹¥Ñ¥…°µÙ…±Õ”Í½±Ù•ÉÌˆ°4(€€€€€€‰¥ÍÉ•Ñ¥é…Ñ¥½¸½˜Á…ÉÑ¥…°‘¥™™•É•¹Ñ¥…°•ÅÕ…Ñ¥½¹Ìˆ°4(€€€€€€‰½µÁ±•á¥Ñä…¹¹Õµ•É¥…°ÍÑ…‰¥±¥Ñäˆ4(€€€t°4(€€€€‰=ÁÑ¥µ¥é…Ñ¥½¸…¹=Á•É…Ñ¥½¹ÌI•Í•…É ˆèl4(€€€€€€‰½¹Ù•àÍ•ÑÌ…¹™Õ¹Ñ¥½¹Ìˆ°4(€€€€€€‰U¹½¹ÍÑÉ…¥¹•½ÁÑ¥µ¥é…Ñ¥½¸ˆ°4(€€€€€€‰½¹ÍÑÉ…¥¹•½ÁÑ¥µ¥é…Ñ¥½¸ˆ°4(€€€€€€‰1¥¹•…ÈÁÉ½É…µµ¥¹œˆ°4(€€€€€€‰%¹Ñ••È…¹½µ‰¥¹…Ñ½É¥…°½ÁÑ¥µ¥é…Ñ¥½¸ˆ°4(€€€€€€‰Õ…±¥Ñä…¹½µÁ±•µ•¹Ñ…ÉäÍ±…­¹•ÍÌˆ°4(€€€€€€‰9•ÑÝ½É¬½ÁÑ¥µ¥é…Ñ¥½¸ˆ°4(€€€€€€‰Y…É¥…Ñ¥½¹…°µ•Ñ¡½‘Ìˆ4(€€€t°4(€€€€‰5…Ñ¡•µ…Ñ¥…°1½¥Œ…¹½Õ¹‘…Ñ¥½¹Ìˆèl4(€€€€€€‰AÉ½Á½Í¥Ñ¥½¹…°…¹ÁÉ•‘¥…Ñ”±½¥Œˆ°4(€€€€€€‰AÉ½½˜µ•Ñ¡½‘Ì…¹™½Éµ…±¥é…Ñ¥½¸ˆ°4(€€€€€€‰M•ÐÑ¡•½Éä…¹…É‘¥¹…±¥Ñäˆ°4(€€€€€€‰I•±…Ñ¥½¹Ì…¹½É‘•ÈÑ¡•½Éäˆ°4(€€€€€€‰½µÁÕÑ…‰¥±¥Ñä…¹Õ¹‘•¥‘…‰¥±¥Ñäˆ°4(€€€€€€‰5½‘•°Ñ¡•½Éä‰…Í¥Ìˆ°4(€€€€€€‰á¥½µ…Ñ¥ŒÍåÍÑ•µÌ…¹½¹Í¥ÍÑ•¹äˆ°4(€€€€€€‰½¹ÍÑÉÕÑ¥Ù”…¹¥¹ÑÕ¥Ñ¥½¹¥ÍÑ¥Œµ…Ñ¡•µ…Ñ¥Ìˆ4(€€€t4(€ô4)ô4

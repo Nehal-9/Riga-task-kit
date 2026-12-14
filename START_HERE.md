@@ -1,51 +1,1 @@
-# Give me a task
-
-Read this file first, then `AGENTS.md`, then `.cursor/rules/`. When the user says "give me a task" (or anything close), do the work below. Do not ask them to restate the rules.
-
-## What you produce
-
-One original Physics, Chemistry, or Biology problem that a working PhD could have set for a qualifying exam, written so a frontier model misses for a real scientific reason.
-
-Official difficulty target: at most 88% success on at least one of the two hard models. Design the miss first. The model should drop a real applicability condition. It should not lose because the English is foggy.
-
-Allowed pressure (pick one, and make the science new):
-
-- activity or fugacity given, then dropped from \(Q\)
-- wrong electron count \(n\)
-- small-\(x\) used when \(x\) is not small
-- identical-particle sign (fermion vs boson)
-- a stated non-default standard state (\(1\,\mathrm{m}\) vs \(1\,\mathrm{M}\) vs \(1\,\mathrm{bar}\))
-- which operator is actually measured
-- reading frame after a stated splice
-- a neglected junction, coincidence, or generation condition
-
-Forbidden: ambiguous wording, hidden definitions, riddles, multiple choice, true/false, yes/no, proof language (`show that`, `prove`, `verify that`), contest problems with the numbers swapped, and clones of `docs/examples/gold-harned-cell/` or of any earlier draft.
-
-Rotate the scientific object. If the last problem opened with a cell diagram, the next one must not. Use a rate law, a Hamiltonian, a pedigree, a sequence plus a code table, a circuit with element values, or enzyme numbers.
-
-## How to write it
-
-Follow `AGENTS.md` exactly.
-
-1. Pick one field, domain, and subdomain from `data/catalogs/domains.json`. If `data/catalogs/platform_domains.json` lists that field, the domain must be on that list.
-2. Design the answer first in `scratch.md`. One closed, unique, hand-checkable object.
-3. Write the prompt so a competent human can solve it from the text plus ordinary graduate knowledge. Put every constant, table row, and convention in the prompt.
-4. At least three substantial `Step N` steps. Last step ends with `Final Answer: $\boxed{...}$`. The answer field is `$...$` with no `\boxed`.
-5. Domain justification is exactly three sentences: This problem involves / The problem also involves / However.
-6. Voice: a specific working scientist, not a chatbot. Open on the physical system and the given data. If `scripts/check_voice.py` flags a phrase, rewrite that sentence from scratch.
-7. After any `task.md` edit, run `python3 scripts/qa_gate.py` on that file and fix every failure. Recompute every equality yourself before setting `independently_verified: true`.
-
-Do not paste `Author Notes` into the platform. Do not submit to Snorkel. The user pastes.
-
-## Files in this kit
-
-- `AGENTS.md` â€” operating contract
-- `.cursor/rules/` â€” acceptance bar, originality, voice, LaTeX, field rules, review mode
-- `docs/guidelines/` â€” V1.3 guidelines and the extracted text
-- `docs/platform/ui-fields.md` â€” paste order
-- `knowledge/model-stump-patterns.md` â€” legal miss modes
-- `data/catalogs/` â€” domains, problem types, answer types
-- `templates/` â€” `task.md`, `scratch.md`
-- `scripts/` â€” `new_task.py`, `qa_gate.py`, `preflight.py`, `promote.py`, `paste_ready.py`
-
-Finished problems are not in this kit. Write a new one. Do not reconstruct one from memory of another expert's item.
+YªçŠx³¬uç%j·Â+ar‰ì¶ë•ë_¢ºŞjË"‚v›•ëÚ®&›•ëj¹âğjÇ^rV«yÜ"¶(Ën±é^µú+­æ¬²('i¹^½ªâi¹^°Œ¥Ù”µ”„Ñ…Í¬4(4)I•…Ñ¡¥Ì™¥±”™¥ÉÍĞ°Ñ¡•¸9QL¹µ‘€°Ñ¡•¸€¹ÕÉÍ½È½ÉÕ±•Ì½€¸]¡•¸Ñ¡”ÕÍ•ÈÍ…åÌ€‰¥Ù”µ”„Ñ…Í¬ˆ€¡½È…¹åÑ¡¥¹œ±½Í”¤°‘¼Ñ¡”İ½É¬‰•±½Ü¸¼¹½Ğ…Í¬Ñ¡•´Ñ¼É•ÍÑ…Ñ”Ñ¡”ÉÕ±•Ì¸4(4(ŒŒ]¡…Ğå½ÔÁÉ½‘Õ”4(4)=¹”½É¥¥¹…°A¡åÍ¥Ì°¡•µ¥ÍÑÉä°	¥½±½ä°½È5…Ñ¡•µ…Ñ¥ÌÁÉ½‰±•´Ñ¡…Ğ„İ½É­¥¹œA¡½Õ±¡…Ù”Í•Ğ™½È„ÅÕ…±¥™å¥¹œ•á…´°İÉ¥ÑÑ•¸Í¼„™É½¹Ñ¥•Èµ½‘•°µ¥ÍÍ•Ì™½È„É•…°Í¥•¹Ñ¥™¥ŒÉ•…Í½¸¸4(4)=™™¥¥…°‘¥™™¥Õ±ÑäÑ…É•Ğè…Ğµ½ÍĞ€àà”ÍÕ•ÍÌ½¸…Ğ±•…ÍĞ½¹”½˜Ñ¡”Ñİ¼¡…Éµ½‘•±Ì¸•Í¥¸Ñ¡”µ¥ÍÌ™¥ÉÍĞ¸Q¡”µ½‘•°Í¡½Õ±‘É½À„É•…°…ÁÁ±¥…‰¥±¥Ñä½¹‘¥Ñ¥½¸¸%ĞÍ¡½Õ±¹½Ğ±½Í”‰•…ÕÍ”Ñ¡”¹±¥Í ¥Ì™½ä¸4(4)±±½İ•ÁÉ•ÍÍÕÉ”€¡Á¥¬½¹”°…¹µ…­”Ñ¡”Í¥•¹”¹•Ü¤è4(4(´…Ñ¥Ù¥Ñä½È™Õ…¥Ñä¥Ù•¸°Ñ¡•¸‘É½ÁÁ•™É½´p¡Ep¤4(´İÉ½¹œ•±•ÑÉ½¸½Õ¹Ğp¡¹p¤4(´Íµ…±°µp¡áp¤ÕÍ•İ¡•¸p¡áp¤¥Ì¹½ĞÍµ…±°4(´¥‘•¹Ñ¥…°µÁ…ÉÑ¥±”Í¥¸€¡™•Éµ¥½¸ÙÌ‰½Í½¸¤4(´„ÍÑ…Ñ•¹½¸µ‘•™…Õ±ĞÍÑ…¹‘…ÉÍÑ…Ñ”€¡p Åp±qµ…Ñ¡Éµíµõp¤ÙÌp Åp±qµ…Ñ¡Éµí5õp¤ÙÌp Åp±qµ…Ñ¡Éµí‰…Éõp¤¤4(´İ¡¥ ½Á•É…Ñ½È¥Ì…ÑÕ…±±äµ•…ÍÕÉ•4(´É•…‘¥¹œ™É…µ”…™Ñ•È„ÍÑ…Ñ•ÍÁ±¥”4(´„¹•±•Ñ•©Õ¹Ñ¥½¸°½¥¹¥‘•¹”°½È•¹•É…Ñ¥½¸½¹‘¥Ñ¥½¸4(4)½É‰¥‘‘•¸è…µ‰¥Õ½ÕÌİ½É‘¥¹œ°¡¥‘‘•¸‘•™¥¹¥Ñ¥½¹Ì°É¥‘‘±•Ì°µÕ±Ñ¥Á±”¡½¥”°ÑÉÕ”½™…±Í”°å•Ì½¹¼°ÁÉ½½˜±…¹Õ…”€¡Í¡½ÜÑ¡…Ñ€°ÁÉ½Ù•€°Ù•É¥™äÑ¡…Ñ€¤°½¹Ñ•ÍĞÁÉ½‰±•µÌİ¥Ñ Ñ¡”¹Õµ‰•ÉÌÍİ…ÁÁ•°…¹±½¹•Ì½˜‘½Ì½•á…µÁ±•Ì½½±µ¡…É¹•µ•±°½€½È½˜…¹ä•…É±¥•È‘É…™Ğ¸4(4)I½Ñ…Ñ”Ñ¡”Í¥•¹Ñ¥™¥Œ½‰©•Ğ¸%˜Ñ¡”±…ÍĞÁÉ½‰±•´½Á•¹•İ¥Ñ „•±°‘¥…É…´°Ñ¡”¹•áĞ½¹”µÕÍĞ¹½Ğ¸UÍ”„É…Ñ”±…Ü°„!…µ¥±Ñ½¹¥…¸°„Á•‘¥É•”°„Í•ÅÕ•¹”Á±ÕÌ„½‘”Ñ…‰±”°„¥ÉÕ¥Ğİ¥Ñ •±•µ•¹ĞÙ…±Õ•Ì°½È•¹éåµ”¹Õµ‰•ÉÌ¸4(4(ŒŒ!½ÜÑ¼İÉ¥Ñ”¥Ğ4(4)½±±½Ü9QL¹µ‘€•á…Ñ±ä¸4(4(Ä¸A¥¬½¹”™¥•±°‘½µ…¥¸°…¹ÍÕ‰‘½µ…¥¸™É½´‘…Ñ„½…Ñ…±½Ì½‘½µ…¥¹Ì¹©Í½¹€¸%˜‘…Ñ„½…Ñ…±½Ì½Á±…Ñ™½Éµ}‘½µ…¥¹Ì¹©Í½¹€±¥ÍÑÌÑ¡…Ğ™¥•±°Ñ¡”‘½µ…¥¸µÕÍĞ‰”½¸Ñ¡…Ğ±¥ÍĞ¸4(È¸•Í¥¸Ñ¡”…¹Íİ•È™¥ÉÍĞ¥¸ÍÉ…Ñ ¹µ‘€¸=¹”±½Í•°Õ¹¥ÅÕ”°¡…¹µ¡•­…‰±”½‰©•Ğ¸4(Ì¸]É¥Ñ”Ñ¡”ÁÉ½µÁĞÍ¼„½µÁ•Ñ•¹Ğ¡Õµ…¸…¸Í½±Ù”¥Ğ™É½´Ñ¡”Ñ•áĞÁ±ÕÌ½É‘¥¹…ÉäÉ…‘Õ…Ñ”­¹½İ±•‘”¸AÕĞ•Ù•Éä½¹ÍÑ…¹Ğ°Ñ…‰±”É½Ü°…¹½¹Ù•¹Ñ¥½¸¥¸Ñ¡”ÁÉ½µÁĞ¸4(Ğ¸Ğ±•…ÍĞÑ¡É•”ÍÕ‰ÍÑ…¹Ñ¥…°MÑ•À9€ÍÑ•ÁÌ¸1…ÍĞÍÑ•À•¹‘Ìİ¥Ñ ¥¹…°¹Íİ•Èè€‘q‰½á•‘ì¸¸¹ô‘€¸Q¡”…¹Íİ•È™¥•±¥Ì€¸¸¸‘€İ¥Ñ ¹¼q‰½á•‘€¸4(Ô¸½µ…¥¸©ÕÍÑ¥™¥…Ñ¥½¸¥Ì•á…Ñ±äÑ¡É•”Í•¹Ñ•¹•ÌèQ¡¥ÌÁÉ½‰±•´¥¹Ù½±Ù•Ì€¼Q¡”ÁÉ½‰±•´…±Í¼¥¹Ù½±Ù•Ì€¼!½İ•Ù•È¸4(Ø¸Y½¥”è„ÍÁ•¥™¥Œİ½É­¥¹œÍ¥•¹Ñ¥ÍĞ°¹½Ğ„¡…Ñ‰½Ğ¸=Á•¸½¸Ñ¡”Á¡åÍ¥…°ÍåÍÑ•´…¹Ñ¡”¥Ù•¸‘…Ñ„¸%˜ÍÉ¥ÁÑÌ½¡•­}Ù½¥”¹Áå€™±…Ì„Á¡É…Í”°É•İÉ¥Ñ”Ñ¡…ĞÍ•¹Ñ•¹”™É½´ÍÉ…Ñ ¸4(Ü¸™Ñ•È…¹äÑ…Í¬¹µ‘€•‘¥Ğ°ÉÕ¸ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½Å…}…Ñ”¹Áå€½¸Ñ¡…Ğ™¥±”…¹™¥à•Ù•Éä™…¥±ÕÉ”¸I•½µÁÕÑ”•Ù•Éä•ÅÕ…±¥Ñäå½ÕÉÍ•±˜‰•™½É”Í•ÑÑ¥¹œ¥¹‘•Á•¹‘•¹Ñ±å}Ù•É¥™¥•èÑÉÕ•€¸4(4)¼¹½ĞÁ…ÍÑ”ÕÑ¡½È9½Ñ•Í€¥¹Ñ¼Ñ¡”Á±…Ñ™½É´¸¼¹½ĞÍÕ‰µ¥ĞÑ¼M¹½É­•°¸Q¡”ÕÍ•ÈÁ…ÍÑ•Ì¸4(4(ŒŒ¥±•Ì¥¸Ñ¡¥Ì­¥Ğ4(4(´9QL¹µ‘€ƒŠP½Á•É…Ñ¥¹œ½¹ÑÉ…Ğ4(´€¹ÕÉÍ½È½ÉÕ±•Ì½€ƒŠP…•ÁÑ…¹”‰…È°½É¥¥¹…±¥Ñä°Ù½¥”°1…Q•`°™¥•±ÉÕ±•Ì°É•Ù¥•Üµ½‘”4(´‘½Ì½Õ¥‘•±¥¹•Ì½€ƒŠPXÄ¸ÌÕ¥‘•±¥¹•Ì…¹Ñ¡”•áÑÉ…Ñ•Ñ•áĞ4(´‘½Ì½Á±…Ñ™½É´½Õ¤µ™¥•±‘Ì¹µ‘€ƒŠPÁ…ÍÑ”½É‘•È4(´­¹½İ±•‘”½µ½‘•°µÍÑÕµÀµÁ…ÑÑ•É¹Ì¹µ‘€ƒŠP±•…°µ¥ÍÌµ½‘•Ì4(´‘…Ñ„½…Ñ…±½Ì½€ƒŠP‘½µ…¥¹Ì°ÁÉ½‰±•´ÑåÁ•Ì°…¹Íİ•ÈÑåÁ•Ì4(´Ñ•µÁ±…Ñ•Ì½€ƒŠPÑ…Í¬¹µ‘€°ÍÉ…Ñ ¹µ‘€4(´ÍÉ¥ÁÑÌ½€ƒŠP¹•İ}Ñ…Í¬¹Áå€°Å…}…Ñ”¹Áå€°ÁÉ•™±¥¡Ğ¹Áå€°ÁÉ½µ½Ñ”¹Áå€°Á…ÍÑ•}É•…‘ä¹Áå€4(4)¥¹¥Í¡•ÁÉ½‰±•µÌ…É”¹½Ğ¥¸Ñ¡¥Ì­¥Ğ¸]É¥Ñ”„¹•Ü½¹”¸¼¹½ĞÉ•½¹ÍÑÉÕĞ½¹”™É½´µ•µ½Éä½˜…¹½Ñ¡•È•áÁ•ÉĞÌ¥Ñ•´¸4
