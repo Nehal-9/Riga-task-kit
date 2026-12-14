@@ -1,1 +1,32 @@
-YªçŠx³¬uç%j·Â+ar‰ì¶ë•ë_¢ºŞjË"‚v›•ëÚ®&›•ëj¹âğjÇ^rV«yÜ"¶(Ën±é^µú+­æ¬²('i¹^½ªâi¹^°ŒI¥„4(4)1½…°…ÕÑ¡½É¥¹œ‘•Í¬™½ÈM¹½É­•°€¨©AÉ½©•ĞI¥„¨¨ƒŠP½É¥¥¹…°A¡åÍ¥Ì°¡•µ¥ÍÑÉä°	¥½±½ä°…¹5…Ñ¡•µ…Ñ¥ÌÁÉ½‰±•µÌÑ¡…ĞÍÑÕµÀ™É½¹Ñ¥•Èµ½‘•±Ì…¹ÍÕÉÙ¥Ù”¡Õµ…¸EÕ…±¥ÑäI•Ù¥•Ü¸4(4)Õ¥‘•±¥¹•ÌèXÄ¸Ì°€ÄØ)Õ±ä€ÈÀÈØ€¡‘½Ì½Õ¥‘•±¥¹•Ì½I¥„µAÉ½©•ĞµÕ¥‘•±¥¹•ÌµXÄ¸Ì¹Á‘™€¤¸4(4)e½Ô‘É…™Ğ¡•É”¸e½ÔÁ…ÍÑ”¥¹Ñ¼-}I¥…}AÉ½‘ÕÑ¥½¸€¼I¥„MÕ‰µ¥ÍÍ¥½¹€¸Q¡¥ÌÉ•Á¼¹•Ù•ÈÍÕ‰µ¥ÑÌ¸4(4(ŒŒMÑ…ÉĞ4(4)‰…Í 4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½¹•İ}Ñ…Í¬¹Áä€´µ™¥•±¡•µ¥ÍÑÉä€´µ‘½µ…¥¸±•ÑÉ½¡•µ¥ÍÑÉä€´µÍÕ‰‘½µ…¥¸€‰9•É¹ÍĞ•ÅÕ…Ñ¥½¸ˆ€´µÑ¥Ñ±”€‰İ½É­¥¹œÑ¥Ñ±”ˆ4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½¹•İ}Ñ…Í¬¹Áä€´µ™¥•±5…Ñ¡•µ…Ñ¥Ì€´µ‘½µ…¥¸€‰I•…°¹…±åÍ¥Ìˆ€´µÍÕ‰‘½µ…¥¸€‰5•…ÍÕÉ”…¹1•‰•ÍÕ”¥¹Ñ•É…Ñ¥½¸ˆ€´µÑ¥Ñ±”€‰İ½É­¥¹œÑ¥Ñ±”ˆ4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½Å…}…Ñ”¹ÁäÍÕ‰µ¥ÍÍ¥½¹Ì½‘É…™ÑÌ¼ñ™½±‘•Èø½Ñ…Í¬¹µ4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½ÁÉ•™±¥¡Ğ¹ÁäÍÕ‰µ¥ÍÍ¥½¹Ì½‘É…™ÑÌ¼ñ™½±‘•Èø½Ñ…Í¬¹µ4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½ÁÉ½µ½Ñ”¹ÁäÍÕ‰µ¥ÍÍ¥½¹Ì½‘É…™ÑÌ¼ñ™½±‘•Èø½Ñ…Í¬¹µÉ•…‘ä4)ÁåÑ¡½¸ÌÍÉ¥ÁÑÌ½Á…ÍÑ•}É•…‘ä¹ÁäÍÕ‰µ¥ÍÍ¥½¹Ì½É•…‘ä¼ñ™½±‘•Èø½Ñ…Í¬¹µ4)€4(4)A…ÍÑ”AMQ¹µ‘€™¥•±µ‰äµ™¥•±ÕÍ¥¹œm‘½Ì½Á±…Ñ™½É´½Õ¤µ™¥•±‘Ì¹µ‘t¡‘½Ì½Á±…Ñ™½É´½Õ¤µ™¥•±‘Ì¹µ¤¸¼¹½ĞÁ…ÍÑ”ÕÑ¡½È9½Ñ•Ì¸4(4(ŒŒ]¡…Ğ€‰…•ÁÑ•ˆµ•…¹Ì4(4)¸¥Ñ•´¥Ì…•ÁÑ•½¹±ä…™Ñ•È„M¹½É­•°É•Ù¥•İ•Èµ…É­Ì€¨©•ÁĞ¨¨¸1½…°É•…‘å€¥Ì¹½Ğ•ÁĞ¸™Ñ•ÈÑ¡…Ğ¡…ÁÁ•¹Ì°µ½Ù”Ñ¡”™½±‘•Èİ¥Ñ ÁÉ½µ½Ñ”¹ÁäƒŠ˜…•ÁÑ•‘€¸4(4)½Éµ…ÑÑ¥¹œ‘•¹Í¥ÑäÑ¼µ…Ñ èm‘½Ì½•á…µÁ±•Ì½½±µ¡…É¹•µ•±°½t¡‘½Ì½•á…µÁ±•Ì½½±µ¡…É¹•µ•±°¼¤¸¼¹½Ğ±½¹”¥ÑÌÍ­•±•Ñ½¸¸4(4(ŒŒ•¹Ğµ…¹Õ…°4(4)m9QL¹µ‘t¡9QL¹µ¤ƒŠP½Á•É…Ñ¥¹œ½¹ÑÉ…Ğ°…•ÁÑ…¹”‰…È°U$µ…À°É•Ù¥•Üµ½‘”°½¸4(4)½±‘•Èµ…Àèm‘½Ì½=1I}5@¹µ‘t¡‘½Ì½=1I}5@¹µ¤¸4(
+# Riga
+
+Local authoring desk for Snorkel **Project Riga** â€” original Physics, Chemistry, Biology, and Mathematics problems that stump frontier models and survive human Quality Review.
+
+Guidelines: V1.3, 16 July 2026 (`docs/guidelines/Riga-Project-Guidelines-V1.3.pdf`).
+
+You draft here. You paste into `EK_Riga_Production / Riga Submission`. This repo never submits.
+
+## Start
+
+```bash
+python3 scripts/new_task.py --field Chemistry --domain Electrochemistry --subdomain "Nernst equation" --title "working title"
+python3 scripts/new_task.py --field Mathematics --domain "Real Analysis" --subdomain "Measure and Lebesgue integration" --title "working title"
+python3 scripts/qa_gate.py submissions/drafts/<folder>/task.md
+python3 scripts/preflight.py submissions/drafts/<folder>/task.md
+python3 scripts/promote.py submissions/drafts/<folder>/task.md ready
+python3 scripts/paste_ready.py submissions/ready/<folder>/task.md
+```
+
+Paste `PASTE.md` field-by-field using [`docs/platform/ui-fields.md`](docs/platform/ui-fields.md). Do not paste Author Notes.
+
+## What "accepted" means
+
+An item is accepted only after a Snorkel reviewer marks **Accept**. Local `ready` is not Accept. After that happens, move the folder with `promote.py â€¦ accepted`.
+
+Formatting density to match: [`docs/examples/gold-harned-cell/`](docs/examples/gold-harned-cell/). Do not clone its skeleton.
+
+## Agent manual
+
+[`AGENTS.md`](AGENTS.md) â€” operating contract, acceptance bar, UI map, review mode, CoC.
+
+Folder map: [`docs/FOLDER_MAP.md`](docs/FOLDER_MAP.md).
